@@ -1,5 +1,11 @@
 [
   {
+    "id": "2026-04-10-railway-build-install-fix",
+    "title": "Hosted builds use a normal install now",
+    "date": "2026-04-10",
+    "description": "The deployment requirements now use a normal package install instead of editable mode, which is more reliable on Railway."
+  },
+  {
     "id": "2026-04-07-deployment-ready-hosted-startup",
     "title": "The app is ready for hosted deployment now",
     "date": "2026-04-07",
