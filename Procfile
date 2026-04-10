@@ -1,1 +1,1 @@
-web: python -m cs_tradeup.deploy
+web: python deploy.py

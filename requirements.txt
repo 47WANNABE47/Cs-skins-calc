@@ -1,1 +1,2 @@
-.[ui]
+brotli>=1,<2
+streamlit>=1.32,<2

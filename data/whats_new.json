@@ -1,5 +1,11 @@
 [
   {
+    "id": "2026-04-10-railway-no-package-build",
+    "title": "Railway now starts straight from the repo",
+    "date": "2026-04-10",
+    "description": "Railway no longer needs to build the local Python package during install. It now installs the external dependencies only and starts from the repo directly, which is more reliable."
+  },
+  {
     "id": "2026-04-10-railway-build-install-fix",
     "title": "Hosted builds use a normal install now",
     "date": "2026-04-10",
