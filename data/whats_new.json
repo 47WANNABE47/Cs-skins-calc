@@ -1,5 +1,11 @@
 [
   {
+    "id": "2026-04-10-empty-data-health-no-crash",
+    "title": "Data Health stays calm when no prices are loaded yet",
+    "date": "2026-04-10",
+    "description": "A brand-new hosted install now shows an empty price state cleanly instead of crashing in Data Health before the first refresh finishes."
+  },
+  {
     "id": "2026-04-10-railway-docker-build-path",
     "title": "Railway can use the included Docker build now",
     "date": "2026-04-10",

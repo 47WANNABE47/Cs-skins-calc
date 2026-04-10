@@ -34,6 +34,18 @@ def test_app_price_debug_report_includes_mapping_and_duplicate_sections(tmp_path
     assert report["reprocessed_summary"]["mapping_examples"]
 
 
+def test_app_price_debug_report_handles_empty_price_store(tmp_path: Path):
+    repo_root = Path(__file__).resolve().parents[1]
+    app = TradeUpApp(tmp_path)
+    app.load_metadata_file(repo_root / "sample_data" / "skins.csv")
+
+    report = app.price_debug_report(PriceCleaningConfig(max_price_age_hours=24, require_full_wear=False))
+
+    assert report["raw_rows"] == 0
+    assert report["mapping_preview"] == []
+    assert report["reprocessed_summary"] is None
+
+
 def test_app_repair_price_mappings_rebuilds_market_hash_names(tmp_path: Path):
     repo_root = Path(__file__).resolve().parents[1]
     app = TradeUpApp(tmp_path)
@@ -70,7 +82,7 @@ def test_optimize_workspace_storage_compacts_json_and_removes_temp_artifacts(tmp
     app.load_metadata_file(repo_root / "sample_data" / "skins.csv")
     app.store.save_refresh_stats({"updated_at": "2026-04-03T12:00:00", "sources": {"skinport": {"rows": 10}}})
     cache_dir = tmp_path / ".cs_tradeup_cache"
-    cache_dir.mkdir()
+    cache_dir.mkdir(exist_ok=True)
     cache_file = cache_dir / "steam_prices.json"
     cache_file.write_text('{\n  "a": 1,\n  "b": 2\n}\n', encoding="utf-8")
     temp_dir = tmp_path / ".tmp_test_runs"

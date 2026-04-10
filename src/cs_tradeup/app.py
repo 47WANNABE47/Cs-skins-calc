@@ -659,10 +659,12 @@ class TradeUpApp:
     def price_debug_report(self, config: PriceCleaningConfig) -> dict[str, object]:
         skins = self._load_active_skins()
         raw_prices = self.store.load_prices()
-        reprocessed = reprocess_price_entries(
-            raw_prices,
-            known_market_names=[skin.full_name for skin in skins],
-        )
+        reprocessed = None
+        if raw_prices:
+            reprocessed = reprocess_price_entries(
+                raw_prices,
+                known_market_names=[skin.full_name for skin in skins],
+            )
         cleaned = validate_and_clean_prices(skins, raw_prices, config=config)
         by_name = {skin.full_name: skin for skin in skins}
         raw_rarity_counts: dict[str, int] = {}
@@ -680,7 +682,7 @@ class TradeUpApp:
             "refresh_stats": self.store.load_refresh_stats(),
             "auto_refresh_status": self.auto_refresh_status(),
             "latest_refresh_job": self.refresh_job_status(),
-            "reprocessed_summary": None if reprocessed.summary is None else {
+            "reprocessed_summary": None if reprocessed is None or reprocessed.summary is None else {
                 "total_input_rows": reprocessed.summary.total_input_rows,
                 "produced_rows": reprocessed.summary.produced_rows,
                 "matched_rows": reprocessed.summary.matched_rows,
