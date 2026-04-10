@@ -1,0 +1,407 @@
+Metadata-Version: 2.4
+Name: cs-tradeup-analyzer
+Version: 0.1.0
+Summary: Local desktop-first CS2 trade-up analysis tool
+Requires-Python: >=3.11
+Description-Content-Type: text/markdown
+Requires-Dist: brotli<2,>=1
+Provides-Extra: ui
+Requires-Dist: streamlit<2,>=1.32; extra == "ui"
+Provides-Extra: dev
+Requires-Dist: pytest<9,>=8; extra == "dev"
+
+# CS2 Trade-Up Analyzer
+
+Local desktop-first trade-up analysis for Counter-Strike 2. Milestone 2 focuses on reliable real-data imports, repeatable daily scans, confidence warnings, and exportable reports.
+
+## What it does
+
+- Imports skin metadata and price data from local files
+- Calculates valid trade-ups for Mil-Spec, Restricted, and Classified inputs
+- Handles mixed-collection weighting and float-sensitive output wear
+- Ranks opportunities by EV, ROI, chance to profit, or downside
+- Validates stale, thin, and missing price coverage
+- Exports ranked CSV plus a detailed JSON scan report
+
+## Project structure
+
+- `src/cs_tradeup/models/`: typed domain entities
+- `src/cs_tradeup/parsers/`: CSV/JSON/HTML import helpers and OCR placeholder
+- `src/cs_tradeup/pricing/`: pluggable pricing provider interface
+- `src/cs_tradeup/tradeups/`: validation, float math, scanning
+- `src/cs_tradeup/ev/`: ranking helpers
+- `src/cs_tradeup/cli/`: argparse CLI
+- `src/cs_tradeup/ui/`: optional Streamlit app
+- `tests/`: unit tests
+- `sample_data/`: seed data for quick start
+
+## Assumptions
+
+- Imported data is user-provided and local.
+- Souvenir trade-ups are excluded from automated scanning.
+- Output valuation uses wear-specific prices where available.
+- Scanner favors the best priced representative inputs and limits brute force with a configurable cap.
+- The pricing layer is abstracted so a future provider can be added without changing core trade-up math.
+
+## Setup
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install -e .[dev]
+```
+
+## Quickstart
+
+From the repo root, run the full daily workflow:
+
+```powershell
+$env:PYTHONPATH="src"
+python -m cs_tradeup.cli.main load-metadata sample_data\skins_complete.csv
+python -m cs_tradeup.cli.main summarize-metadata
+python -m cs_tradeup.cli.main validate-metadata
+python -m cs_tradeup.cli.main import-prices sample_data\prices.csv --format canonical-csv
+python -m cs_tradeup.cli.main validate-prices --require-full-wear --max-price-age 24
+python -m cs_tradeup.cli.main scan-tradeups --budget-cap 15 --rank-by ev --steam-fee --require-full-wear --max-price-age 24 --export-csv results.csv --export-json scan-report.json
+python -m cs_tradeup.cli.main scan-tradeups --budget-cap 15 --rank-by roi
+python -m cs_tradeup.cli.main scan-tradeups --budget-cap 15 --rank-by profit_chance
+```
+
+Open `results.csv` in Excel, LibreOffice Calc, or another spreadsheet tool to inspect the ranked opportunities. Use `scan-report.json` when you want the detailed per-scan metadata and warning set.
+
+## Metadata Coverage
+
+The repo now contains three metadata-related files:
+
+- `sample_data/skins.csv`: tiny sample data for quick smoke tests
+- `sample_data/skins_complete.csv`: expanded normal-skin metadata dataset for trade-up analysis
+- `data/skins_metadata.csv`: canonical metadata file that the app and website load automatically on startup
+
+The canonical metadata file is kept separate from price data and is intended for real scans. A convenient UI button can refresh it from the bundled complete dataset.
+
+Canonical metadata fields include:
+
+- `market_name`
+- `weapon_name`
+- `skin_name`
+- `rarity`
+- `collection_name`
+- `collection_type`
+- `float_min`
+- `float_max`
+- `tradeup_eligible`
+- `next_rarity`
+- `normal_compatible`
+- `stattrak_compatible`
+- `souvenir_compatible`
+- `output_group_key`
+
+Useful metadata commands:
+
+```powershell
+python -m cs_tradeup.cli.main load-metadata sample_data\skins_complete.csv
+python -m cs_tradeup.cli.main summarize-metadata
+python -m cs_tradeup.cli.main validate-metadata
+```
+
+The app is ready to scan when `validate-metadata` reports zero validation errors and zero missing mappings.
+
+## Canonical Price CSV
+
+Use this header for the production import path:
+
+```text
+market_name,wear,price,timestamp,source,quantity,stattrak,souvenir
+```
+
+Notes:
+
+- `timestamp` must be ISO 8601, for example `2026-03-27T09:30:00` or `2026-03-27T09:30:00+00:00`
+- `price` must be positive
+- `quantity` may be blank but low or missing quantity will be warned on
+- `weapon_name` and `skin_name` are optional because they can be parsed from `market_name`
+- malformed `market_name` values are normalized before import when metadata is available
+- merged names like `AK-47 | Black Grid AK-47 | Foundation AWP | Overcast` are split into separate rows during import preview and import
+
+## Simple Pasted-Table Format
+
+The fallback import path accepts a tab-delimited pasted table with this header:
+
+```text
+market_name    wear    price    quantity    timestamp    source
+```
+
+Save the pasted table to a `.txt` file and import it with:
+
+```powershell
+python -m cs_tradeup.cli.main import-prices daily_prices.txt --format pasted-table
+```
+
+## Narrow Site Provider
+
+The repo now includes a deliberately narrow single-site provider for small explicit fetches only. It does not support category scans, whole-site crawling, or pagination.
+
+Use it like this:
+
+```powershell
+$env:PYTHONPATH="src"
+python -m cs_tradeup.cli.main fetch-site-prices `
+  --base-url https://example.test `
+  --market-name "AK-47 | Foundation" `
+  --market-name "M4A4 | Mainframe" `
+  --timeout 10 `
+  --retry-count 2 `
+  --cache-ttl 3600 `
+  --user-agent "cs-tradeup-analyzer/0.1" `
+  --throttle-seconds 1.0
+```
+
+For a single wear-specific fetch:
+
+```powershell
+python -m cs_tradeup.cli.main fetch-site-prices `
+  --base-url https://example.test `
+  --market-name "AK-47 | Foundation" `
+  --wear "Field-Tested"
+```
+
+The provider expects each explicit item endpoint to return JSON shaped like:
+
+```json
+{
+  "market_name": "AK-47 | Foundation",
+  "prices": [
+    {
+      "wear": "Field-Tested",
+      "price": 1.25,
+      "timestamp": "2026-03-27T10:00:00",
+      "quantity": 4
+    }
+  ]
+}
+```
+
+Fetched results are normalized into the same canonical `PriceEntry` schema, cached locally with TTL, and appended to the repo’s stored price data.
+
+## Price Quality Workflow
+
+The analyzer now supports a stricter price enrichment and validation pipeline:
+
+- multiple observations per skin and wear
+- configurable aggregation: `lowest`, `median`, `latest`
+- maximum price age filtering
+- optional full-wear coverage requirement
+- low-liquidity and thin-data warnings
+- source prioritization
+- low-price outlier removal
+
+Useful commands:
+
+```powershell
+python -m cs_tradeup.cli.main validate-prices --require-full-wear --max-price-age 24
+python -m cs_tradeup.cli.main summarize-prices --aggregation median --source-priority "manual=1.0,csv=0.8,scraped=0.6"
+python -m cs_tradeup.cli.main clean-prices --output cleaned_prices.csv --outlier-threshold 0.4
+python -m cs_tradeup.cli.main scan-tradeups --aggregation median --require-full-wear --max-price-age 24 --min-confidence-score 90
+```
+
+## Automatic Skinport Import
+
+The first automatic importer is now Skinport-based and writes into the same local price store the scanner already uses.
+
+How it works:
+
+- builds explicit `market_hash_name` values from loaded metadata and valid wears
+- fetches Skinport sales history in batches
+- parses names like `AK-47 | Slate (Field-Tested)` into `AK-47 | Slate` plus `Field-Tested`
+- stores normalized prices as local `PriceEntry` rows with `source=skinport`, `currency`, and fetch timestamp
+- upserts the latest Skinport row per skin, wear, source, and currency
+
+Default pricing choice:
+
+- `last_7_days.median`
+- fallback order: `last_30_days.median`, `last_90_days.median`, `last_24_hours.median`
+
+Refresh prices on demand:
+
+```powershell
+python -m cs_tradeup.cli.main refresh-skinport-prices --currency EUR --limit-market-hash-names 200
+```
+
+You can narrow the scope:
+
+```powershell
+python -m cs_tradeup.cli.main refresh-skinport-prices `
+  --rarity "Mil-Spec" `
+  --rarity "Restricted" `
+  --collection "The Gamma Collection" `
+  --currency EUR `
+  --limit-market-hash-names 150
+```
+
+After refresh, the scanner automatically uses the saved prices:
+
+```powershell
+python -m cs_tradeup.cli.main scan-tradeups --steam-fee --rank-by ev
+```
+
+## Streamlit UI
+
+Install the optional UI dependency:
+
+```powershell
+python -m pip install -e .[ui]
+```
+
+Run the app:
+
+```powershell
+$env:PYTHONPATH="src"
+streamlit run app.py
+```
+
+The UI supports:
+
+- home dashboard with dataset summary and stale-data warnings
+- loading and refreshing the canonical skin metadata file
+- uploading CSV or JSON price files
+- refreshing prices automatically from Skinport
+- pasting table text for import preview
+- viewing imported prices
+- scanning trade-ups
+- filtering by budget, rarity, EV, ROI, chance to profit, and confidence
+- inspecting a single trade-up breakdown
+- viewing price health plus metadata health issues
+- showing a zero-results diagnostics panel when a scan returns nothing
+- exporting results as CSV and JSON
+
+Suggested website workflow:
+
+1. Load metadata on `Home` if needed
+2. Go to `Refresh Prices`
+3. Fetch Skinport prices into local storage
+4. Go to `Scan Trade-Ups`
+5. Run the scan with the refreshed dataset
+
+## Commands
+
+- `import-skins PATH`
+- `load-metadata PATH`
+- `validate-metadata`
+- `summarize-metadata`
+- `import-prices PATH [--format auto|canonical-csv|pasted-table]`
+- `fetch-site-prices --base-url URL --market-name NAME [--market-name NAME ...] [--wear WEAR] [--timeout FLOAT] [--retry-count INT] [--cache-ttl INT] [--user-agent TEXT] [--throttle-seconds FLOAT]`
+- `validate-data [--stale-after-hours INT] [--thin-quantity-threshold INT]`
+- `validate-prices [--aggregation lowest|median|latest] [--require-full-wear] [--max-price-age INT] [--thin-quantity-threshold INT] [--outlier-threshold FLOAT] [--source-priority TEXT]`
+- `summarize-prices [--aggregation lowest|median|latest] [--require-full-wear] [--max-price-age INT] [--thin-quantity-threshold INT] [--outlier-threshold FLOAT] [--source-priority TEXT]`
+- `clean-prices [--aggregation lowest|median|latest] [--require-full-wear] [--max-price-age INT] [--thin-quantity-threshold INT] [--outlier-threshold FLOAT] [--source-priority TEXT] [--output FILE]`
+- `refresh-skinport-prices [--currency EUR] [--timeout FLOAT] [--retry-count INT] [--cache-ttl INT] [--user-agent TEXT] [--throttle-seconds FLOAT] [--batch-size INT] [--price-metric TEXT] [--rarity RARITY] [--collection NAME] [--limit-market-hash-names INT]`
+- `scan-tradeups [--aggregation lowest|median|latest] [--fee-rate FLOAT] [--steam-fee] [--budget-cap FLOAT] [--rarity RARITY] [--collection NAME] [--wear-target WEAR] [--min-chance-to-profit FLOAT] [--min-ev FLOAT] [--max-worst-case-loss FLOAT] [--rank-by ev|roi|profit_chance|downside] [--mode normal|stattrak] [--max-price-age INT] [--require-full-wear] [--thin-quantity-threshold INT] [--outlier-threshold FLOAT] [--source-priority TEXT] [--only-high-confidence] [--min-confidence-score INT] [--export-csv FILE] [--export-json FILE]`
+- `diagnose-scan [--aggregation lowest|median|latest] [--fee-rate FLOAT] [--steam-fee] [--budget-cap FLOAT] [--rarity RARITY] [--collection NAME] [--wear-target WEAR] [--min-chance-to-profit FLOAT] [--min-ev FLOAT] [--max-worst-case-loss FLOAT] [--rank-by ev|roi|profit_chance|downside] [--mode normal|stattrak] [--max-price-age INT] [--require-full-wear] [--thin-quantity-threshold INT] [--outlier-threshold FLOAT] [--source-priority TEXT] [--only-high-confidence] [--min-confidence-score INT] [--debug]`
+- `show-tradeup RESULTS_FILE ID`
+- `export-results SOURCE_FILE TARGET_FILE`
+
+## Data formats
+
+### Skin CSV fields
+
+- `weapon_name`
+- `skin_name`
+- `rarity`
+- `collection`
+- `float_min`
+- `float_max`
+- `stattrak_compatible`
+- `souvenir_compatible`
+- `tradeup_eligible`
+
+### Canonical metadata CSV fields
+
+- `market_name`
+- `weapon_name`
+- `skin_name`
+- `rarity`
+- `collection_name`
+- `collection_type`
+- `float_min`
+- `float_max`
+- `tradeup_eligible`
+- `next_rarity`
+- `normal_compatible`
+- `stattrak_compatible`
+- `souvenir_compatible`
+- `output_group_key`
+
+### Price CSV fields
+
+- `market_name`
+- `wear`
+- `price`
+- `timestamp` ISO 8601
+- `source`
+- `quantity`
+- `stattrak`
+- `souvenir`
+
+## Testing
+
+```powershell
+python -m pytest
+```
+
+## Troubleshooting
+
+### Why am I seeing 0 trade-ups?
+
+Run:
+
+```powershell
+python -m cs_tradeup.cli.main diagnose-scan --debug
+```
+
+The diagnostics output explains:
+
+- whether metadata is loaded
+- whether imported price rows matched metadata names
+- how many stale prices were excluded
+- how many skins are missing wear-specific prices
+- whether collections are missing output prices
+- how many raw candidate trade-ups existed before quality filtering
+- how many were removed by backend quality rules
+- how many were removed by your scan filters
+
+If the Streamlit UI returns zero results, the Scan page now shows the same breakdown under **Why 0 trade-ups were found**.
+
+### Why are price rows unmatched?
+
+The importer now normalizes and previews malformed names before saving:
+
+- trims extra whitespace
+- standardizes `Weapon | Skin Name`
+- fixes malformed separators such as `AK-47|Foundation`
+- splits merged names into multiple rows
+- uses safe fuzzy matching against loaded metadata when exact matching fails
+
+Example:
+
+```text
+Before: AK-47 | Black Grid AK-47 | Foundation AWP | Overcast
+After:
+- AK-47 | Black Grid
+- AK-47 | Foundation
+- AWP | Overcast
+```
+
+If a name still cannot be matched with high confidence, it stays unmatched and the import summary shows examples so you can fix the source data safely.
+
+## Safety
+
+This project does not ship with live scraping. The workflow is intentionally local-file driven and suitable for repeatable manual or low-frequency daily use.
+
+## Repo-Local Skills
+
+Reusable workflow skills are available in:
+
+- `.codex/skills/import-latest-prices/`
+- `.codex/skills/scan-pink-to-red/`
+- `.codex/skills/export-top-tradeups/`
+- `.codex/skills/validate-pricing-data/`

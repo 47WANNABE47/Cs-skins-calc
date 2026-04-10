@@ -1,0 +1,1383 @@
+weapon_name,skin_name,rarity,collection,float_min,float_max,stattrak_compatible,souvenir_compatible,tradeup_eligible
+Desert Eagle,Heat Treated,Classified,Limited Edition Item,0.000,1.000,false,false,false
+AUG,Sweeper,Consumer,The 2018 Inferno Collection,0.000,0.600,false,false,true
+MAG-7,Rust Coat,Consumer,The 2018 Inferno Collection,0.000,1.000,false,false,true
+MP5-SD,Dirt Drop,Consumer,The 2018 Inferno Collection,0.060,0.800,false,false,true
+MP9,Slide,Consumer,The 2018 Inferno Collection,0.060,0.800,false,false,true
+UMP-45,Mudder,Consumer,The 2018 Inferno Collection,0.060,0.800,false,false,true
+Glock-18,High Beam,Industrial,The 2018 Inferno Collection,0.000,0.080,false,false,true
+MAC-10,Calf Skin,Industrial,The 2018 Inferno Collection,0.000,1.000,false,false,true
+PP-Bizon,Candy Apple,Industrial,The 2018 Inferno Collection,0.000,0.300,false,false,true
+R8 Revolver,Nitro,Industrial,The 2018 Inferno Collection,0.060,0.800,false,false,true
+M4A4,Converter,Mil-spec,The 2018 Inferno Collection,0.000,0.400,false,false,true
+SSG 08,Hand Brake,Mil-spec,The 2018 Inferno Collection,0.000,1.000,false,false,true
+Sawed-Off,Brake Light,Mil-spec,The 2018 Inferno Collection,0.000,0.080,false,false,true
+USP-S,Check Engine,Mil-spec,The 2018 Inferno Collection,0.000,0.600,false,false,true
+AK-47,Safety Net,Restricted,The 2018 Inferno Collection,0.000,0.600,false,false,true
+MP7,Fade,Restricted,The 2018 Inferno Collection,0.000,0.250,false,false,true
+P250,Vino Primo,Restricted,The 2018 Inferno Collection,0.000,1.000,false,false,true
+Dual Berettas,Twin Turbo,Classified,The 2018 Inferno Collection,0.000,1.000,false,false,false
+SG 553,Integrale,Classified,The 2018 Inferno Collection,0.000,1.000,false,false,false
+Five-SeveN,Coolant,Consumer,The 2018 Nuke Collection,0.000,0.500,false,false,true
+Nova,Mandrel,Consumer,The 2018 Nuke Collection,0.000,0.500,false,false,true
+P250,Facility Draft,Consumer,The 2018 Nuke Collection,0.000,0.500,false,false,true
+PP-Bizon,Facility Sketch,Consumer,The 2018 Nuke Collection,0.000,0.500,false,false,true
+UMP-45,Facility Dark,Consumer,The 2018 Nuke Collection,0.000,0.500,false,false,true
+Galil AR,Cold Fusion,Industrial,The 2018 Nuke Collection,0.000,0.830,false,false,true
+M4A4,Mainframe,Industrial,The 2018 Nuke Collection,0.000,0.500,false,false,true
+MP7,Motherboard,Industrial,The 2018 Nuke Collection,0.000,0.500,false,false,true
+Negev,Bulkhead,Industrial,The 2018 Nuke Collection,0.000,0.500,false,false,true
+AWP,Acheron,Mil-spec,The 2018 Nuke Collection,0.000,0.830,false,false,true
+MP5-SD,Co-Processor,Mil-spec,The 2018 Nuke Collection,0.000,0.500,false,false,true
+P250,Exchanger,Mil-spec,The 2018 Nuke Collection,0.000,0.500,false,false,true
+P90,Facility Negative,Mil-spec,The 2018 Nuke Collection,0.000,0.500,false,false,true
+AUG,Random Access,Restricted,The 2018 Nuke Collection,0.000,0.500,false,false,true
+Glock-18,Nuclear Garden,Restricted,The 2018 Nuke Collection,0.000,0.700,false,false,true
+MAG-7,Core Breach,Restricted,The 2018 Nuke Collection,0.000,1.000,false,false,true
+M4A1-S,Control Panel,Classified,The 2018 Nuke Collection,0.000,1.000,false,false,false
+Tec-9,Remote Control,Classified,The 2018 Nuke Collection,0.000,1.000,false,false,false
+MP7,Prey,Consumer,The 2021 Dust 2 Collection,0.000,0.480,false,false,true
+P90,Desert DDPAT,Consumer,The 2021 Dust 2 Collection,0.000,0.500,false,false,true
+R8 Revolver,Desert Brush,Consumer,The 2021 Dust 2 Collection,0.000,0.600,false,false,true
+SG 553,Bleached,Consumer,The 2021 Dust 2 Collection,0.000,0.500,false,false,true
+Sawed-Off,Parched,Consumer,The 2021 Dust 2 Collection,0.000,0.490,false,false,true
+AUG,Spalted Wood,Industrial,The 2021 Dust 2 Collection,0.000,0.480,false,false,true
+Five-SeveN,Withered Vine,Industrial,The 2021 Dust 2 Collection,0.000,0.500,false,false,true
+M249,Midnight Palm,Industrial,The 2021 Dust 2 Collection,0.000,0.500,false,false,true
+MP9,Old Roots,Industrial,The 2021 Dust 2 Collection,0.000,0.500,false,false,true
+G3SG1,New Roots,Mil-spec,The 2021 Dust 2 Collection,0.000,0.550,false,false,true
+Galil AR,Amber Fade,Mil-spec,The 2021 Dust 2 Collection,0.000,0.400,false,false,true
+Nova,Quick Sand,Mil-spec,The 2021 Dust 2 Collection,0.000,0.500,false,false,true
+P250,Black & Tan,Mil-spec,The 2021 Dust 2 Collection,0.000,0.500,false,false,true
+M4A4,Red DDPAT,Restricted,The 2021 Dust 2 Collection,0.000,0.500,false,false,true
+MAC-10,Case Hardened,Restricted,The 2021 Dust 2 Collection,0.000,1.000,false,false,true
+USP-S,Orange Anolis,Restricted,The 2021 Dust 2 Collection,0.000,0.370,false,false,true
+SSG 08,Death Strike,Classified,The 2021 Dust 2 Collection,0.000,0.800,false,false,false
+UMP-45,Fade,Classified,The 2021 Dust 2 Collection,0.000,0.080,false,false,false
+MAC-10,Sienna Damask,Consumer,The 2021 Mirage Collection,0.000,0.600,false,false,true
+MAG-7,Navy Sheen,Consumer,The 2021 Mirage Collection,0.000,0.550,false,false,true
+P250,Drought,Consumer,The 2021 Mirage Collection,0.000,0.440,false,false,true
+PP-Bizon,Anolis,Consumer,The 2021 Mirage Collection,0.000,0.500,false,false,true
+SSG 08,Prey,Consumer,The 2021 Mirage Collection,0.000,0.480,false,false,true
+CZ75-Auto,Midnight Palm,Industrial,The 2021 Mirage Collection,0.000,0.500,false,false,true
+Dual Berettas,Drift Wood,Industrial,The 2021 Mirage Collection,0.000,0.600,false,false,true
+FAMAS,CaliCamo,Industrial,The 2021 Mirage Collection,0.000,0.600,false,false,true
+P90,Verdant Growth,Industrial,The 2021 Mirage Collection,0.000,0.470,false,false,true
+M249,Humidor,Mil-spec,The 2021 Mirage Collection,0.000,0.500,false,false,true
+MP9,Music Box,Mil-spec,The 2021 Mirage Collection,0.000,0.550,false,false,true
+SG 553,Desert Blossom,Mil-spec,The 2021 Mirage Collection,0.000,0.490,false,false,true
+USP-S,Purple DDPAT,Mil-spec,The 2021 Mirage Collection,0.000,0.550,false,false,true
+AUG,Sand Storm,Restricted,The 2021 Mirage Collection,0.000,0.500,false,false,true
+Glock-18,Pink DDPAT,Restricted,The 2021 Mirage Collection,0.060,0.800,false,false,true
+XM1014,Elegant Vines,Restricted,The 2021 Mirage Collection,0.000,0.370,false,false,true
+Desert Eagle,Fennec Fox,Classified,The 2021 Mirage Collection,0.000,0.800,false,false,false
+MP5-SD,Oxide Oasis,Classified,The 2021 Mirage Collection,0.000,0.550,false,false,false
+AUG,Amber Fade,Mil-spec,The 2021 Train Collection,0.000,0.400,false,false,true
+Desert Eagle,Sputnik,Mil-spec,The 2021 Train Collection,0.000,0.500,false,false,true
+M4A1-S,Fizzy POP,Mil-spec,The 2021 Train Collection,0.000,0.570,false,false,true
+R8 Revolver,Blaze,Mil-spec,The 2021 Train Collection,0.000,0.080,false,false,true
+SSG 08,Spring Twilly,Mil-spec,The 2021 Train Collection,0.000,0.550,false,false,true
+Tec-9,Safety Net,Mil-spec,The 2021 Train Collection,0.000,0.600,false,false,true
+UMP-45,Full Stop,Mil-spec,The 2021 Train Collection,0.000,0.600,false,false,true
+AWP,POP AWP,Restricted,The 2021 Train Collection,0.000,0.440,false,false,true
+CZ75-Auto,Syndicate,Restricted,The 2021 Train Collection,0.000,0.700,false,false,true
+MP5-SD,Autumn Twilly,Restricted,The 2021 Train Collection,0.000,0.580,false,false,true
+Nova,Red Quartz,Restricted,The 2021 Train Collection,0.000,0.400,false,false,true
+P2000,Space Race,Restricted,The 2021 Train Collection,0.000,0.600,false,false,true
+FAMAS,Meltdown,Classified,The 2021 Train Collection,0.000,0.400,false,false,true
+MAC-10,Propaganda,Classified,The 2021 Train Collection,0.000,0.620,false,false,true
+USP-S,Whiteout,Classified,The 2021 Train Collection,0.060,0.800,false,false,true
+Glock-18,Gamma Doppler,Covert,The 2021 Train Collection,0.000,0.500,false,false,false
+M4A4,The Coalition,Covert,The 2021 Train Collection,0.000,1.000,false,false,false
+CZ75-Auto,Framework,Consumer,The 2021 Vertigo Collection,0.000,0.800,false,false,true
+Dual Berettas,Oil Change,Consumer,The 2021 Vertigo Collection,0.000,0.500,false,false,true
+FAMAS,Faulty Wiring,Consumer,The 2021 Vertigo Collection,0.000,0.500,false,false,true
+MAC-10,Strats,Consumer,The 2021 Vertigo Collection,0.000,0.600,false,false,true
+XM1014,Blue Tire,Consumer,The 2021 Vertigo Collection,0.000,0.550,false,false,true
+Glock-18,Red Tire,Industrial,The 2021 Vertigo Collection,0.000,0.550,false,false,true
+PP-Bizon,Breaker Box,Industrial,The 2021 Vertigo Collection,0.000,0.440,false,false,true
+SSG 08,Carbon Fiber,Industrial,The 2021 Vertigo Collection,0.000,0.120,false,false,true
+UMP-45,Mechanism,Industrial,The 2021 Vertigo Collection,0.000,0.490,false,false,true
+AK-47,Green Laminate,Mil-spec,The 2021 Vertigo Collection,0.020,0.400,false,false,true
+Negev,Infrastructure,Mil-spec,The 2021 Vertigo Collection,0.000,0.490,false,false,true
+Nova,Interlock,Mil-spec,The 2021 Vertigo Collection,0.000,0.500,false,false,true
+Galil AR,CAUTION!,Restricted,The 2021 Vertigo Collection,0.000,0.550,false,false,true
+MAG-7,Prism Terrace,Restricted,The 2021 Vertigo Collection,0.000,0.370,false,false,true
+P250,Digital Architect,Restricted,The 2021 Vertigo Collection,0.000,0.490,false,false,true
+Five-SeveN,Fall Hazard,Classified,The 2021 Vertigo Collection,0.010,0.520,false,false,true
+SG 553,Hazard Pay,Classified,The 2021 Vertigo Collection,0.000,0.480,false,false,true
+M4A1-S,Imminent Danger,Covert,The 2021 Vertigo Collection,0.000,0.800,false,false,false
+Dual Berettas,Silver Pour,Consumer,The Achroma Collection,0.000,0.680,false,false,true
+M249,Sleet,Consumer,The Achroma Collection,0.000,0.700,false,false,true
+MP9,Dizzy,Consumer,The Achroma Collection,0.000,0.650,false,false,true
+Nova,Currents,Consumer,The Achroma Collection,0.000,0.650,false,false,true
+P250,Sleet,Consumer,The Achroma Collection,0.000,0.700,false,false,true
+PP-Bizon,Bizoom,Consumer,The Achroma Collection,0.000,0.580,false,false,true
+SCAR-20,Zinc,Consumer,The Achroma Collection,0.000,0.600,false,false,true
+SSG 08,Sans Comic,Consumer,The Achroma Collection,0.000,0.500,false,false,true
+FAMAS,Vendetta,Industrial,The Achroma Collection,0.000,0.600,false,false,true
+M4A4,Aeolian Dark,Industrial,The Achroma Collection,0.000,0.650,false,false,true
+MAC-10,Snow Splash,Industrial,The Achroma Collection,0.000,0.600,false,false,true
+MP5-SD,Snow Splash,Industrial,The Achroma Collection,0.000,0.600,false,false,true
+R8 Revolver,Dark Chamber,Industrial,The Achroma Collection,0.000,0.800,false,false,true
+AUG,Creep,Mil-spec,The Achroma Collection,0.000,0.800,false,false,true
+Desert Eagle,The Daily Deagle,Mil-spec,The Achroma Collection,0.000,0.580,false,false,true
+P2000,Grip Tape,Mil-spec,The Achroma Collection,0.000,0.750,false,false,true
+P90,Aeolian Light,Mil-spec,The Achroma Collection,0.000,0.650,false,false,true
+AK-47,Breakthrough,Restricted,The Achroma Collection,0.000,0.750,false,false,true
+Glock-18,Trace Lock,Restricted,The Achroma Collection,0.000,0.700,false,false,true
+AWP,The End,Classified,The Achroma Collection,0.000,1.000,false,false,false
+Five-SeveN,Anodized Gunmetal,Consumer,The Alpha Collection,0.000,0.080,false,false,true
+M249,Jungle DDPAT,Consumer,The Alpha Collection,0.060,0.800,false,false,true
+MP7,Groundwater,Consumer,The Alpha Collection,0.060,0.800,false,false,true
+MP9,Dry Season,Consumer,The Alpha Collection,0.060,0.800,false,false,true
+Tec-9,Tornado,Consumer,The Alpha Collection,0.060,0.800,false,false,true
+XM1014,Jungle,Consumer,The Alpha Collection,0.060,0.800,false,false,true
+Glock-18,Sand Dune,Industrial,The Alpha Collection,0.060,0.800,false,false,true
+Negev,Palm,Industrial,The Alpha Collection,0.060,0.800,false,false,true
+P250,Facets,Industrial,The Alpha Collection,0.060,0.800,false,false,true
+SSG 08,Mayan Dreams,Industrial,The Alpha Collection,0.060,0.800,false,false,true
+Sawed-Off,Mosaico,Industrial,The Alpha Collection,0.060,0.800,false,false,true
+AUG,Anodized Navy,Mil-spec,The Alpha Collection,0.000,0.080,false,false,true
+MAG-7,Hazard,Mil-spec,The Alpha Collection,0.060,0.800,false,false,true
+PP-Bizon,Rust Coat,Mil-spec,The Alpha Collection,0.000,1.000,false,false,true
+FAMAS,Spitfire,Restricted,The Alpha Collection,0.060,0.800,false,false,false
+SCAR-20,Emerald,Restricted,The Alpha Collection,0.000,0.080,false,false,false
+Nova,Army Sheen,Consumer,The Ancient Collection,0.000,0.300,false,false,true
+P90,Ancient Earth,Consumer,The Ancient Collection,0.000,0.500,false,false,true
+R8 Revolver,Night,Consumer,The Ancient Collection,0.060,0.800,false,false,true
+SG 553,Lush Ruins,Consumer,The Ancient Collection,0.000,0.700,false,false,true
+SSG 08,Jungle Dashed,Consumer,The Ancient Collection,0.060,0.800,false,false,true
+CZ75-Auto,Silver,Industrial,The Ancient Collection,0.000,0.080,false,false,true
+G3SG1,Ancient Ritual,Industrial,The Ancient Collection,0.000,0.760,false,false,true
+MP7,Tall Grass,Industrial,The Ancient Collection,0.000,0.650,false,false,true
+P2000,Panther Camo,Industrial,The Ancient Collection,0.000,0.500,false,false,true
+AUG,Carved Jade,Mil-spec,The Ancient Collection,0.000,0.200,false,false,true
+FAMAS,Dark Water,Mil-spec,The Ancient Collection,0.100,0.260,false,false,true
+Galil AR,Dusk Ruins,Mil-spec,The Ancient Collection,0.000,0.600,false,false,true
+Tec-9,Blast From the Past,Mil-spec,The Ancient Collection,0.000,0.650,false,false,true
+MAC-10,Gold Brick,Restricted,The Ancient Collection,0.000,0.700,false,false,true
+USP-S,Ancient Visions,Restricted,The Ancient Collection,0.000,0.450,false,false,true
+XM1014,Ancient Lore,Restricted,The Ancient Collection,0.000,0.500,false,false,true
+AK-47,Panthera onca,Classified,The Ancient Collection,0.000,1.000,false,false,true
+P90,Run and Hide,Classified,The Ancient Collection,0.000,1.000,false,false,true
+M4A1-S,Welcome to the Jungle,Covert,The Ancient Collection,0.000,1.000,false,false,false
+AUG,Snake Pit,Consumer,The Anubis Collection,0.000,0.550,false,false,true
+M249,Submerged,Consumer,The Anubis Collection,0.020,0.800,false,false,true
+MP7,Sunbaked,Consumer,The Anubis Collection,0.000,1.000,false,false,true
+R8 Revolver,Inlay,Consumer,The Anubis Collection,0.000,0.760,false,false,true
+XM1014,Hieroglyph,Consumer,The Anubis Collection,0.000,1.000,false,false,true
+M4A1-S,Mud-Spec,Industrial,The Anubis Collection,0.000,0.730,false,false,true
+MAC-10,Echoing Sands,Industrial,The Anubis Collection,0.020,0.800,false,false,true
+SSG 08,Azure Glyph,Industrial,The Anubis Collection,0.010,0.990,false,false,true
+USP-S,Desert Tactical,Industrial,The Anubis Collection,0.000,1.000,false,false,true
+AK-47,Steel Delta,Mil-spec,The Anubis Collection,0.000,0.730,false,false,true
+AWP,Black Nile,Mil-spec,The Anubis Collection,0.000,0.750,false,false,true
+MAG-7,Copper Coated,Mil-spec,The Anubis Collection,0.000,1.000,false,false,true
+Tec-9,Mummy's Rot,Mil-spec,The Anubis Collection,0.000,1.000,false,false,true
+Glock-18,Ramese's Reach,Restricted,The Anubis Collection,0.000,1.000,false,false,true
+Nova,Sobek's Bite,Restricted,The Anubis Collection,0.000,1.000,false,false,true
+P90,ScaraB Rush,Restricted,The Anubis Collection,0.000,1.000,false,false,true
+FAMAS,Waters of Nephthys,Classified,The Anubis Collection,0.000,0.700,false,false,true
+P250,Apep's Curse,Classified,The Anubis Collection,0.000,1.000,false,false,true
+M4A4,Eye of Horus,Covert,The Anubis Collection,0.000,0.700,false,false,false
+FAMAS,Hexane,Mil-spec,The Arms Deal 2 Collection,0.000,0.400,false,false,true
+M4A1-S,Blood Tiger,Mil-spec,The Arms Deal 2 Collection,0.000,0.300,false,false,true
+P250,Hive,Mil-spec,The Arms Deal 2 Collection,0.000,0.300,false,false,true
+SCAR-20,Crimson Web,Mil-spec,The Arms Deal 2 Collection,0.060,0.800,false,false,true
+Tec-9,Blue Titanium,Mil-spec,The Arms Deal 2 Collection,0.000,0.040,false,false,true
+Dual Berettas,Hemoglobin,Restricted,The Arms Deal 2 Collection,0.000,0.200,false,false,true
+Five-SeveN,Case Hardened,Restricted,The Arms Deal 2 Collection,0.000,1.000,false,false,true
+MP9,Hypnotic,Restricted,The Arms Deal 2 Collection,0.000,0.080,false,false,true
+Nova,Graphite,Restricted,The Arms Deal 2 Collection,0.000,0.120,false,false,true
+P90,Cold Blooded,Classified,The Arms Deal 2 Collection,0.000,0.080,false,false,true
+USP-S,Serum,Classified,The Arms Deal 2 Collection,0.000,0.250,false,false,true
+SSG 08,Blood in the Water,Covert,The Arms Deal 2 Collection,0.060,0.200,false,false,false
+CZ75-Auto,Crimson Web,Mil-spec,The Arms Deal 3 Collection,0.060,0.800,false,false,true
+Dual Berettas,Panther,Mil-spec,The Arms Deal 3 Collection,0.000,0.580,false,false,true
+Glock-18,Blue Fissure,Mil-spec,The Arms Deal 3 Collection,0.060,0.580,false,false,true
+P2000,Red FragCam,Mil-spec,The Arms Deal 3 Collection,0.000,0.700,false,false,true
+USP-S,Stainless,Mil-spec,The Arms Deal 3 Collection,0.000,0.800,false,false,true
+CZ75-Auto,Tread Plate,Restricted,The Arms Deal 3 Collection,0.000,0.200,false,false,true
+Desert Eagle,Heirloom,Restricted,The Arms Deal 3 Collection,0.000,0.800,false,false,true
+Five-SeveN,Copper Galaxy,Restricted,The Arms Deal 3 Collection,0.000,0.200,false,false,true
+Tec-9,Titanium Bit,Restricted,The Arms Deal 3 Collection,0.000,0.200,false,false,true
+CZ75-Auto,The Fuschia Is Now,Classified,The Arms Deal 3 Collection,0.000,0.400,false,false,true
+P250,Undertow,Classified,The Arms Deal 3 Collection,0.000,0.200,false,false,true
+CZ75-Auto,Victoria,Covert,The Arms Deal 3 Collection,0.000,0.750,false,false,false
+AUG,Wings,Mil-spec,The Arms Deal Collection,0.000,0.140,false,false,true
+MP7,Skulls,Mil-spec,The Arms Deal Collection,0.100,0.260,false,false,true
+SG 553,Ultraviolet,Mil-spec,The Arms Deal Collection,0.060,0.800,false,false,true
+Glock-18,Dragon Tattoo,Restricted,The Arms Deal Collection,0.000,0.080,false,false,true
+M4A1-S,Dark Water,Restricted,The Arms Deal Collection,0.100,0.260,false,false,true
+USP-S,Dark Water,Restricted,The Arms Deal Collection,0.100,0.260,false,false,true
+AK-47,Case Hardened,Classified,The Arms Deal Collection,0.000,1.000,false,false,true
+Desert Eagle,Hypnotic,Classified,The Arms Deal Collection,0.000,0.080,false,false,true
+AWP,Lightning Strike,Covert,The Arms Deal Collection,0.000,0.080,false,false,false
+Galil AR,Grey Smoke,Consumer,The Ascent Collection,0.000,0.600,false,false,true
+MAC-10,Storm Camo,Consumer,The Ascent Collection,0.000,0.640,false,false,true
+MP5-SD,Lime Hex,Consumer,The Ascent Collection,0.000,0.640,false,false,true
+MP9,Buff Blue,Consumer,The Ascent Collection,0.000,0.650,false,false,true
+P250,Plum Netting,Consumer,The Ascent Collection,0.000,0.600,false,false,true
+P90,Blue Tac,Consumer,The Ascent Collection,0.000,0.600,false,false,true
+R8 Revolver,Cobalt Grip,Consumer,The Ascent Collection,0.000,0.800,false,false,true
+SG 553,Night Camo,Consumer,The Ascent Collection,0.000,0.800,false,false,true
+SSG 08,Grey Smoke,Consumer,The Ascent Collection,0.000,0.600,false,false,true
+Sawed-Off,Runoff,Consumer,The Ascent Collection,0.000,0.780,false,false,true
+Tec-9,Blue Blast,Consumer,The Ascent Collection,0.000,0.800,false,false,true
+Dual Berettas,Rose Nacre,Industrial,The Ascent Collection,0.000,0.700,false,false,true
+Five-SeveN,Sky Blue,Industrial,The Ascent Collection,0.000,0.600,false,false,true
+Galil AR,Robin's Egg,Industrial,The Ascent Collection,0.000,0.600,false,false,true
+Glock-18,Ocean Topo,Industrial,The Ascent Collection,0.000,0.600,false,false,true
+M4A4,Naval Shred Camo,Industrial,The Ascent Collection,0.000,0.600,false,false,true
+Negev,Sour Grapes,Industrial,The Ascent Collection,0.000,0.800,false,false,true
+Nova,Turquoise Pour,Industrial,The Ascent Collection,0.000,0.680,false,false,true
+XM1014,Gum Wall Camo,Industrial,The Ascent Collection,0.000,0.600,false,false,true
+Zeus x27,Electric Blue,Industrial,The Ascent Collection,0.000,0.750,false,false,true
+Desert Eagle,Mint Fan,Mil-spec,The Ascent Collection,0.000,0.600,false,false,true
+FAMAS,Yeti Camo,Mil-spec,The Ascent Collection,0.000,0.700,false,false,true
+MP9,Cobalt Paisley,Mil-spec,The Ascent Collection,0.000,0.650,false,false,true
+P2000,Royal Baroque,Mil-spec,The Ascent Collection,0.000,0.600,false,false,true
+P90,Reef Grief,Mil-spec,The Ascent Collection,0.000,0.600,false,false,true
+AK-47,Midnight Laminate,Restricted,The Ascent Collection,0.000,0.750,false,false,true
+USP-S,Royal Guard,Restricted,The Ascent Collection,0.000,0.600,false,false,true
+M4A1-S,Stratosphere,Classified,The Ascent Collection,0.000,0.800,false,false,false
+SG 553,Tornado,Consumer,The Assault Collection,0.060,0.800,false,false,true
+UMP-45,Caramel,Consumer,The Assault Collection,0.060,0.800,false,false,true
+Five-SeveN,Candy Apple,Industrial,The Assault Collection,0.000,0.300,false,false,true
+AUG,Hot Rod,Mil-spec,The Assault Collection,0.000,0.080,false,false,true
+MP9,Bulldozer,Restricted,The Assault Collection,0.060,0.800,false,false,false
+Five-SeveN,Jungle,Consumer,The Aztec Collection,0.060,0.800,false,false,true
+Nova,Forest Leaves,Consumer,The Aztec Collection,0.060,0.800,false,false,true
+SSG 08,Lichen Dashed,Consumer,The Aztec Collection,0.060,0.800,false,false,true
+AK-47,Jungle Spray,Industrial,The Aztec Collection,0.060,0.800,false,false,true
+M4A4,Jungle Tiger,Industrial,The Aztec Collection,0.060,0.800,false,false,true
+Tec-9,Ossified,Mil-spec,The Aztec Collection,0.000,0.080,false,false,false
+CZ75-Auto,Green Plaid,Consumer,The Baggage Collection,0.000,0.580,false,false,true
+G3SG1,Contractor,Consumer,The Baggage Collection,0.060,0.800,false,false,true
+MP7,Olive Plaid,Consumer,The Baggage Collection,0.000,0.580,false,false,true
+MP9,Green Plaid,Consumer,The Baggage Collection,0.000,0.580,false,false,true
+SSG 08,Sand Dune,Consumer,The Baggage Collection,0.060,0.800,false,false,true
+MAC-10,Commuter,Industrial,The Baggage Collection,0.000,1.000,false,false,true
+P2000,Coach Class,Industrial,The Baggage Collection,0.000,1.000,false,false,true
+P90,Leather,Industrial,The Baggage Collection,0.000,1.000,false,false,true
+SG 553,Traveler,Industrial,The Baggage Collection,0.000,1.000,false,false,true
+Sawed-Off,First Class,Mil-spec,The Baggage Collection,0.000,0.500,false,false,true
+USP-S,Business Class,Mil-spec,The Baggage Collection,0.000,1.000,false,false,true
+XM1014,Red Leather,Mil-spec,The Baggage Collection,0.000,0.560,false,false,true
+AK-47,First Class,Restricted,The Baggage Collection,0.000,1.000,false,false,true
+Desert Eagle,Pilot,Restricted,The Baggage Collection,0.000,1.000,false,false,true
+AK-47,Jet Set,Classified,The Baggage Collection,0.000,1.000,false,false,false
+MP7,Forest DDPAT,Consumer,The Bank Collection,0.060,0.800,false,false,true
+Negev,Army Sheen,Consumer,The Bank Collection,0.000,0.300,false,false,true
+R8 Revolver,Bone Mask,Consumer,The Bank Collection,0.060,0.800,false,false,true
+SG 553,Army Sheen,Consumer,The Bank Collection,0.000,0.300,false,false,true
+Sawed-Off,Forest DDPAT,Consumer,The Bank Collection,0.060,0.800,false,false,true
+Tec-9,Urban DDPAT,Consumer,The Bank Collection,0.060,0.800,false,false,true
+G3SG1,Green Apple,Industrial,The Bank Collection,0.000,0.300,false,false,true
+Glock-18,Death Rattle,Industrial,The Bank Collection,0.080,0.500,false,false,true
+MAC-10,Silver,Industrial,The Bank Collection,0.000,0.080,false,false,true
+Nova,Caged Steel,Industrial,The Bank Collection,0.000,0.200,false,false,true
+UMP-45,Carbon Fiber,Industrial,The Bank Collection,0.000,0.120,false,false,true
+CZ75-Auto,Tuxedo,Mil-spec,The Bank Collection,0.000,0.800,false,false,true
+Desert Eagle,Meteorite,Mil-spec,The Bank Collection,0.000,0.180,false,false,true
+Galil AR,Tuxedo,Mil-spec,The Bank Collection,0.000,0.800,false,false,true
+AK-47,Emerald Pinstripe,Restricted,The Bank Collection,0.000,1.000,false,false,true
+P250,Franklin,Classified,The Bank Collection,0.000,0.400,false,false,false
+AUG,Commando Company,Consumer,The Boreal Collection,0.000,0.650,false,false,true
+FAMAS,Palm,Consumer,The Boreal Collection,0.000,0.750,false,false,true
+G3SG1,Green Cell,Consumer,The Boreal Collection,0.000,0.650,false,false,true
+M249,Sage Camo,Consumer,The Boreal Collection,0.000,0.600,false,false,true
+MAG-7,Copper Oxide,Consumer,The Boreal Collection,0.000,0.650,false,false,true
+MAG-7,Copper Oxidee,Consumer,The Boreal Collection,0.000,0.650,false,false,true
+MP9,Pine,Consumer,The Boreal Collection,0.000,0.700,false,false,true
+Negev,Raw Ceramic,Consumer,The Boreal Collection,0.000,0.750,false,false,true
+P250,Copper Oxide,Consumer,The Boreal Collection,0.000,0.650,false,false,true
+SSG 08,Green Ceramic,Consumer,The Boreal Collection,0.000,0.750,false,false,true
+Tec-9,Raw Ceramic,Consumer,The Boreal Collection,0.000,0.750,false,false,true
+UMP-45,Green Swirl,Consumer,The Boreal Collection,0.000,0.700,false,false,true
+Zeus x27,Swamp DDPAT,Consumer,The Boreal Collection,0.000,0.600,false,false,true
+AK-47,VariCamo Grey,Industrial,The Boreal Collection,0.000,0.670,false,false,true
+Dual Berettas,Polished Malachite,Industrial,The Boreal Collection,0.000,0.800,false,false,true
+Galil AR,Acid Dart,Industrial,The Boreal Collection,0.000,0.600,false,false,true
+MAC-10,Acid Hex,Industrial,The Boreal Collection,0.000,0.580,false,false,true
+P2000,Marsh,Industrial,The Boreal Collection,0.000,0.600,false,false,true
+P90,Mustard Gas,Industrial,The Boreal Collection,0.000,0.630,false,false,true
+R8 Revolver,Leafhopper,Industrial,The Boreal Collection,0.000,0.650,false,false,true
+SSG 08,Tiger Tear,Industrial,The Boreal Collection,0.000,0.550,false,false,true
+Tec-9,Garter-9,Industrial,The Boreal Collection,0.000,0.700,false,false,true
+AK-47,Wintergreen,Mil-spec,The Boreal Collection,0.000,0.750,false,false,true
+MAC-10,Poplar Thicket,Mil-spec,The Boreal Collection,0.000,0.680,false,false,true
+MP5-SD,Gold Leaf,Mil-spec,The Boreal Collection,0.000,0.600,false,false,true
+USP-S,Tropical Breeze,Mil-spec,The Boreal Collection,0.000,0.550,false,false,true
+XM1014,Copperflage,Mil-spec,The Boreal Collection,0.000,0.600,false,false,true
+Glock-18,Glockingbird,Restricted,The Boreal Collection,0.000,0.670,false,false,true
+M4A4,Sheet Lightning,Restricted,The Boreal Collection,0.000,0.750,false,false,true
+AWP,Green Energy,Classified,The Boreal Collection,0.000,0.750,false,false,false
+Dual Berettas,Black Limba,Mil-spec,The Bravo Collection,0.060,0.800,false,false,true
+G3SG1,Demeter,Mil-spec,The Bravo Collection,0.060,0.800,false,false,true
+Galil AR,Shattered,Mil-spec,The Bravo Collection,0.060,0.800,false,false,true
+Nova,Tempest,Mil-spec,The Bravo Collection,0.060,0.220,false,false,true
+SG 553,Wave Spray,Mil-spec,The Bravo Collection,0.060,0.800,false,false,true
+UMP-45,Bone Pile,Mil-spec,The Bravo Collection,0.060,0.340,false,false,true
+M4A1-S,Bright Water,Restricted,The Bravo Collection,0.100,0.220,false,false,true
+M4A4,Zirka,Restricted,The Bravo Collection,0.060,0.420,false,false,true
+MAC-10,Graven,Restricted,The Bravo Collection,0.060,0.800,false,false,true
+USP-S,Overgrowth,Restricted,The Bravo Collection,0.060,0.800,false,false,true
+AWP,Graphite,Classified,The Bravo Collection,0.000,0.120,false,false,true
+P2000,Ocean Foam,Classified,The Bravo Collection,0.000,0.120,false,false,true
+P90,Emerald Dragon,Classified,The Bravo Collection,0.060,0.520,false,false,true
+AK-47,Fire Serpent,Covert,The Bravo Collection,0.060,0.760,false,false,false
+Desert Eagle,Golden Koi,Covert,The Bravo Collection,0.000,0.120,false,false,false
+MP7,Urban Hazard,Mil-spec,The Breakout Collection,0.000,0.500,false,false,true
+Negev,Desert-Strike,Mil-spec,The Breakout Collection,0.000,0.500,false,false,true
+P2000,Ivory,Mil-spec,The Breakout Collection,0.000,1.000,false,false,true
+SSG 08,Abyss,Mil-spec,The Breakout Collection,0.000,1.000,false,false,true
+UMP-45,Labyrinth,Mil-spec,The Breakout Collection,0.000,0.400,false,false,true
+CZ75-Auto,Tigris,Restricted,The Breakout Collection,0.000,1.000,false,false,true
+Nova,Koi,Restricted,The Breakout Collection,0.000,0.300,false,false,true
+P250,Supernova,Restricted,The Breakout Collection,0.000,0.400,false,false,true
+PP-Bizon,Osiris,Restricted,The Breakout Collection,0.000,0.500,false,false,true
+Desert Eagle,Conspiracy,Classified,The Breakout Collection,0.000,0.300,false,false,true
+Five-SeveN,Fowl Play,Classified,The Breakout Collection,0.000,1.000,false,false,true
+Glock-18,Water Elemental,Classified,The Breakout Collection,0.000,0.700,false,false,true
+M4A1-S,Cyrex,Covert,The Breakout Collection,0.000,0.500,false,false,false
+P90,Asiimov,Covert,The Breakout Collection,0.000,0.920,false,false,false
+Dual Berettas,Elite 1.6,Mil-spec,The CS20 Collection,0.000,0.700,false,false,true
+FAMAS,Decommissioned,Mil-spec,The CS20 Collection,0.000,1.000,false,false,true
+Glock-18,Sacrifice,Mil-spec,The CS20 Collection,0.000,1.000,false,false,true
+MAC-10,Classic Crate,Mil-spec,The CS20 Collection,0.000,1.000,false,false,true
+MAG-7,Popdog,Mil-spec,The CS20 Collection,0.000,0.800,false,false,true
+SCAR-20,Assault,Mil-spec,The CS20 Collection,0.000,0.620,false,false,true
+Tec-9,Flash Out,Mil-spec,The CS20 Collection,0.000,0.700,false,false,true
+Five-SeveN,Buddy,Restricted,The CS20 Collection,0.000,0.550,false,false,true
+M249,Aztec,Restricted,The CS20 Collection,0.000,0.750,false,false,true
+MP5-SD,Agent,Restricted,The CS20 Collection,0.000,1.000,false,false,true
+P250,Inferno,Restricted,The CS20 Collection,0.000,0.680,false,false,true
+UMP-45,Plastique,Restricted,The CS20 Collection,0.000,0.800,false,false,true
+AUG,Death by Puppy,Classified,The CS20 Collection,0.000,0.400,false,false,true
+MP9,Hydra,Classified,The CS20 Collection,0.000,1.000,false,false,true
+P90,Nostalgia,Classified,The CS20 Collection,0.000,0.570,false,false,true
+AWP,Wildfire,Covert,The CS20 Collection,0.010,0.700,false,false,false
+FAMAS,Commemoration,Covert,The CS20 Collection,0.000,0.500,false,false,false
+AUG,Radiation Hazard,Industrial,The Cache Collection,0.000,0.550,false,false,true
+Five-SeveN,Hot Shot,Industrial,The Cache Collection,0.000,1.000,false,false,true
+Negev,Nuclear Waste,Industrial,The Cache Collection,0.000,0.400,false,false,true
+P250,Contamination,Industrial,The Cache Collection,0.000,0.830,false,false,true
+PP-Bizon,Chemical Green,Industrial,The Cache Collection,0.000,0.900,false,false,true
+SG 553,Fallout Warning,Industrial,The Cache Collection,0.000,0.800,false,false,true
+Glock-18,Reactor,Mil-spec,The Cache Collection,0.000,1.000,false,false,true
+MAC-10,Nuclear Garden,Mil-spec,The Cache Collection,0.000,0.700,false,false,true
+MP9,Setting Sun,Mil-spec,The Cache Collection,0.000,1.000,false,false,true
+Tec-9,Toxic,Mil-spec,The Cache Collection,0.000,0.700,false,false,true
+XM1014,Bone Machine,Mil-spec,The Cache Collection,0.000,0.600,false,false,true
+FAMAS,Styx,Restricted,The Cache Collection,0.000,0.600,false,false,false
+Galil AR,Cerberus,Restricted,The Cache Collection,0.000,0.900,false,false,false
+AUG,Navy Murano,Consumer,The Canals Collection,0.000,1.000,false,false,true
+CZ75-Auto,Indigo,Consumer,The Canals Collection,0.060,0.800,false,false,true
+Negev,Boroque Sand,Consumer,The Canals Collection,0.000,1.000,false,false,true
+R8 Revolver,Canal Spray,Consumer,The Canals Collection,0.060,0.600,false,false,true
+SCAR-20,Stone Mosaico,Consumer,The Canals Collection,0.060,0.500,false,false,true
+AK-47,Baroque Purple,Industrial,The Canals Collection,0.000,1.000,false,false,true
+P250,Dark Filigree,Industrial,The Canals Collection,0.000,0.500,false,false,true
+SG 553,Candy Apple,Industrial,The Canals Collection,0.000,0.700,false,false,true
+Tec-9,Orange Murano,Industrial,The Canals Collection,0.000,1.000,false,false,true
+Dual Berettas,Emerald,Mil-spec,The Canals Collection,0.000,0.080,false,false,true
+G3SG1,Violet Murano,Mil-spec,The Canals Collection,0.000,0.500,false,false,true
+P90,Baroque Red,Mil-spec,The Canals Collection,0.000,0.500,false,false,true
+SSG 08,Orange Filigree,Mil-spec,The Canals Collection,0.000,0.500,false,false,true
+MAC-10,Red Filigree,Restricted,The Canals Collection,0.000,0.500,false,false,true
+MP9,Stained Glass,Restricted,The Canals Collection,0.000,0.500,false,false,true
+Nova,Baroque Orange,Restricted,The Canals Collection,0.000,0.500,false,false,true
+MAG-7,Cinquedea,Classified,The Canals Collection,0.000,1.000,false,false,false
+CZ75-Auto,Army Sheen,Consumer,The Chop Shop Collection,0.000,0.300,false,false,true
+M249,Impact Drill,Consumer,The Chop Shop Collection,0.000,1.000,false,false,true
+MAG-7,Seabird,Consumer,The Chop Shop Collection,0.000,1.000,false,false,true
+SCAR-20,Army Sheen,Consumer,The Chop Shop Collection,0.000,0.300,false,false,true
+Desert Eagle,Night,Industrial,The Chop Shop Collection,0.060,0.800,false,false,true
+Galil AR,Urban Rubble,Industrial,The Chop Shop Collection,0.000,0.500,false,false,true
+USP-S,Para Green,Industrial,The Chop Shop Collection,0.000,0.800,false,false,true
+CZ75-Auto,Emerald,Mil-spec,The Chop Shop Collection,0.000,0.080,false,false,true
+Five-SeveN,Nitro,Mil-spec,The Chop Shop Collection,0.060,0.800,false,false,true
+MAC-10,Fade,Mil-spec,The Chop Shop Collection,0.000,0.080,false,false,true
+MP7,Full Stop,Mil-spec,The Chop Shop Collection,0.000,0.600,false,false,true
+P250,Whiteout,Mil-spec,The Chop Shop Collection,0.060,0.800,false,false,true
+Dual Berettas,Duelist,Restricted,The Chop Shop Collection,0.000,1.000,false,false,true
+SG 553,Bulldozer,Restricted,The Chop Shop Collection,0.060,0.800,false,false,true
+Glock-18,Twilight Galaxy,Classified,The Chop Shop Collection,0.000,0.200,false,false,false
+M4A1-S,Hot Rod,Classified,The Chop Shop Collection,0.000,0.080,false,false,false
+AK-47,Elite Build,Mil-spec,The Chroma 2 Collection,0.000,1.000,false,false,true
+Desert Eagle,Bronze Deco,Mil-spec,The Chroma 2 Collection,0.000,0.460,false,false,true
+MP7,Armor Core,Mil-spec,The Chroma 2 Collection,0.000,0.500,false,false,true
+Negev,Man-o'-war,Mil-spec,The Chroma 2 Collection,0.100,0.200,false,false,true
+P250,Valence,Mil-spec,The Chroma 2 Collection,0.000,0.800,false,false,true
+Sawed-Off,Origami,Mil-spec,The Chroma 2 Collection,0.000,0.550,false,false,true
+AWP,Worm God,Restricted,The Chroma 2 Collection,0.000,0.450,false,false,true
+CZ75-Auto,Pole Position,Restricted,The Chroma 2 Collection,0.000,0.700,false,false,true
+MAG-7,Heat,Restricted,The Chroma 2 Collection,0.000,1.000,false,false,true
+UMP-45,Grand Prix,Restricted,The Chroma 2 Collection,0.250,0.350,false,false,true
+FAMAS,Djinn,Classified,The Chroma 2 Collection,0.000,1.000,false,false,true
+Five-SeveN,Monkey Business,Classified,The Chroma 2 Collection,0.100,0.900,false,false,true
+Galil AR,Eco,Classified,The Chroma 2 Collection,0.100,0.850,false,false,true
+M4A1-S,Hyper Beast,Covert,The Chroma 2 Collection,0.000,1.000,false,false,false
+MAC-10,Neon Rider,Covert,The Chroma 2 Collection,0.000,0.450,false,false,false
+Dual Berettas,Ventilators,Mil-spec,The Chroma 3 Collection,0.000,0.450,false,false,true
+G3SG1,Orange Crash,Mil-spec,The Chroma 3 Collection,0.000,0.520,false,false,true
+M249,Spectre,Mil-spec,The Chroma 3 Collection,0.000,0.500,false,false,true
+MP9,Bioleak,Mil-spec,The Chroma 3 Collection,0.000,0.500,false,false,true
+P2000,Oceanic,Mil-spec,The Chroma 3 Collection,0.000,0.600,false,false,true
+SG 553,Atlas,Mil-spec,The Chroma 3 Collection,0.000,0.810,false,false,true
+Sawed-Off,Fubar,Mil-spec,The Chroma 3 Collection,0.400,1.000,false,false,true
+CZ75-Auto,Red Astor,Restricted,The Chroma 3 Collection,0.000,1.000,false,false,true
+Galil AR,Firefight,Restricted,The Chroma 3 Collection,0.000,1.000,false,false,true
+SSG 08,Ghost Crusader,Restricted,The Chroma 3 Collection,0.000,1.000,false,false,true
+Tec-9,Re-Entry,Restricted,The Chroma 3 Collection,0.000,0.430,false,false,true
+XM1014,Black Tie,Restricted,The Chroma 3 Collection,0.000,0.750,false,false,true
+AUG,Fleet Flock,Classified,The Chroma 3 Collection,0.000,1.000,false,false,true
+P250,Asiimov,Classified,The Chroma 3 Collection,0.100,1.000,false,false,true
+UMP-45,Primal Saber,Classified,The Chroma 3 Collection,0.000,0.770,false,false,true
+M4A1-S,Chantico's Fire,Covert,The Chroma 3 Collection,0.000,0.990,false,false,false
+PP-Bizon,Judgement of Anubis,Covert,The Chroma 3 Collection,0.000,0.500,false,false,false
+Glock-18,Catacombs,Mil-spec,The Chroma Collection,0.000,0.500,false,false,true
+M249,System Lock,Mil-spec,The Chroma Collection,0.000,0.800,false,false,true
+MP9,Deadly Poison,Mil-spec,The Chroma Collection,0.000,1.000,false,false,true
+SCAR-20,Grotto,Mil-spec,The Chroma Collection,0.000,0.500,false,false,true
+XM1014,Quicksilver,Mil-spec,The Chroma Collection,0.000,0.500,false,false,true
+Desert Eagle,Naga,Restricted,The Chroma Collection,0.000,1.000,false,false,true
+Dual Berettas,Urban Shock,Restricted,The Chroma Collection,0.000,0.470,false,false,true
+MAC-10,Malachite,Restricted,The Chroma Collection,0.000,0.500,false,false,true
+Sawed-Off,Serenity,Restricted,The Chroma Collection,0.000,0.500,false,false,true
+AK-47,Cartel,Classified,The Chroma Collection,0.000,0.750,false,false,true
+M4A4,龍王 (Dragon King),Classified,The Chroma Collection,0.000,0.750,false,false,true
+P250,Muertos,Classified,The Chroma Collection,0.000,0.600,false,false,true
+AWP,Man-o'-war,Covert,The Chroma Collection,0.100,0.200,false,false,false
+Galil AR,Chatterbox,Covert,The Chroma Collection,0.350,0.850,false,false,false
+Five-SeveN,Flame Test,Mil-spec,The Clutch Collection,0.000,0.650,false,false,true
+MP9,Black Sand,Mil-spec,The Clutch Collection,0.000,1.000,false,false,true
+P2000,Urban Hazard,Mil-spec,The Clutch Collection,0.000,1.000,false,false,true
+PP-Bizon,Night Riot,Mil-spec,The Clutch Collection,0.000,0.800,false,false,true
+R8 Revolver,Grip,Mil-spec,The Clutch Collection,0.000,1.000,false,false,true
+SG 553,Aloha,Mil-spec,The Clutch Collection,0.000,0.550,false,false,true
+XM1014,Oxide Blaze,Mil-spec,The Clutch Collection,0.000,0.700,false,false,true
+Glock-18,Moonrise,Restricted,The Clutch Collection,0.000,0.650,false,false,true
+MAG-7,SWAG-7,Restricted,The Clutch Collection,0.000,0.920,false,false,true
+Negev,Lionfish,Restricted,The Clutch Collection,0.000,0.550,false,false,true
+Nova,Wild Six,Restricted,The Clutch Collection,0.000,0.800,false,false,true
+UMP-45,Arctic Wolf,Restricted,The Clutch Collection,0.000,0.800,false,false,true
+AUG,Stymphalian,Classified,The Clutch Collection,0.000,0.630,false,false,true
+AWP,Mortis,Classified,The Clutch Collection,0.000,0.640,false,false,true
+USP-S,Cortex,Classified,The Clutch Collection,0.000,1.000,false,false,true
+M4A4,Neo-Noir,Covert,The Clutch Collection,0.000,0.900,false,false,false
+MP7,Bloodsport,Covert,The Clutch Collection,0.000,0.650,false,false,false
+Dual Berettas,Briar,Consumer,The Cobblestone Collection,0.000,0.220,false,false,true
+MAC-10,Indigo,Consumer,The Cobblestone Collection,0.060,0.800,false,false,true
+P90,Storm,Consumer,The Cobblestone Collection,0.060,0.800,false,false,true
+SCAR-20,Storm,Consumer,The Cobblestone Collection,0.060,0.800,false,false,true
+UMP-45,Indigo,Consumer,The Cobblestone Collection,0.060,0.800,false,false,true
+MAG-7,Silver,Industrial,The Cobblestone Collection,0.000,0.080,false,false,true
+Nova,Green Apple,Industrial,The Cobblestone Collection,0.000,0.300,false,false,true
+Sawed-Off,Rust Coat,Industrial,The Cobblestone Collection,0.000,0.800,false,false,true
+USP-S,Royal Blue,Industrial,The Cobblestone Collection,0.060,0.800,false,false,true
+MP9,Dark Age,Mil-spec,The Cobblestone Collection,0.000,0.220,false,false,true
+P2000,Chainmail,Mil-spec,The Cobblestone Collection,0.000,0.220,false,false,true
+CZ75-Auto,Chalice,Restricted,The Cobblestone Collection,0.000,0.100,false,false,false
+Desert Eagle,Hand Cannon,Restricted,The Cobblestone Collection,0.010,0.700,false,false,false
+AUG,Surveillance,Consumer,The Control Collection,0.000,0.600,false,false,true
+CZ75-Auto,Jungle Dashed,Consumer,The Control Collection,0.060,0.800,false,false,true
+MP9,Army Sheen,Consumer,The Control Collection,0.000,0.300,false,false,true
+P250,Forest Night,Consumer,The Control Collection,0.060,0.800,false,false,true
+XM1014,Charter,Consumer,The Control Collection,0.000,0.650,false,false,true
+Desert Eagle,The Bronze,Industrial,The Control Collection,0.000,0.300,false,false,true
+Dual Berettas,Switch Board,Industrial,The Control Collection,0.000,0.650,false,false,true
+MAG-7,Carbon Fiber,Industrial,The Control Collection,0.000,0.120,false,false,true
+MP5-SD,Nitro,Industrial,The Control Collection,0.060,0.800,false,false,true
+M4A4,Global Offensive,Mil-spec,The Control Collection,0.000,0.700,false,false,true
+P2000,Dispatch,Mil-spec,The Control Collection,0.000,0.650,false,false,true
+SCAR-20,Magna Carta,Mil-spec,The Control Collection,0.000,0.600,false,false,true
+SSG 08,Threat Detected,Mil-spec,The Control Collection,0.000,0.650,false,false,true
+FAMAS,Prime Conspiracy,Restricted,The Control Collection,0.000,0.550,false,false,true
+Five-SeveN,Berries And Cherries,Restricted,The Control Collection,0.000,0.100,false,false,true
+UMP-45,Crime Scene,Restricted,The Control Collection,0.000,0.750,false,false,true
+M4A1-S,Blue Phosphor,Classified,The Control Collection,0.000,0.080,false,false,true
+USP-S,Target Acquired,Classified,The Control Collection,0.000,0.500,false,false,true
+AWP,Fade,Covert,The Control Collection,0.000,0.080,false,false,false
+Glock-18,Oxide Blaze,Mil-spec,The Danger Zone Collection,0.000,0.850,false,false,true
+M4A4,Magnesium,Mil-spec,The Danger Zone Collection,0.000,1.000,false,false,true
+MP9,Modest Threat,Mil-spec,The Danger Zone Collection,0.000,0.750,false,false,true
+Nova,Wood Fired,Mil-spec,The Danger Zone Collection,0.000,0.750,false,false,true
+SG 553,Danger Close,Mil-spec,The Danger Zone Collection,0.020,0.800,false,false,true
+Sawed-Off,Black Sand,Mil-spec,The Danger Zone Collection,0.000,0.900,false,false,true
+Tec-9,Fubar,Mil-spec,The Danger Zone Collection,0.140,1.000,false,false,true
+G3SG1,Scavenger,Restricted,The Danger Zone Collection,0.000,0.650,false,false,true
+Galil AR,Signal,Restricted,The Danger Zone Collection,0.000,0.500,false,false,true
+MAC-10,Pipe Down,Restricted,The Danger Zone Collection,0.000,0.900,false,false,true
+P250,Nevermore,Restricted,The Danger Zone Collection,0.000,0.400,false,false,true
+USP-S,Flashback,Restricted,The Danger Zone Collection,0.000,0.500,false,false,true
+Desert Eagle,Mecha Industries,Classified,The Danger Zone Collection,0.000,0.600,false,false,true
+MP5-SD,Phosphor,Classified,The Danger Zone Collection,0.000,0.800,false,false,true
+UMP-45,Momentum,Classified,The Danger Zone Collection,0.000,0.500,false,false,true
+AK-47,Asiimov,Covert,The Danger Zone Collection,0.050,0.700,false,false,false
+AWP,Neo-Noir,Covert,The Danger Zone Collection,0.000,0.500,false,false,false
+Five-SeveN,Scrawl,Mil-spec,The Dreams & Nightmares Collection,0.000,1.000,false,false,true
+MAC-10,Ensnared,Mil-spec,The Dreams & Nightmares Collection,0.000,0.900,false,false,true
+MAG-7,Foresight,Mil-spec,The Dreams & Nightmares Collection,0.000,0.700,false,false,true
+MP5-SD,Necro Jr.,Mil-spec,The Dreams & Nightmares Collection,0.000,1.000,false,false,true
+P2000,Lifted Spirits,Mil-spec,The Dreams & Nightmares Collection,0.000,1.000,false,false,true
+SCAR-20,Poultrygeist,Mil-spec,The Dreams & Nightmares Collection,0.000,0.570,false,false,true
+Sawed-Off,Spirit Board,Mil-spec,The Dreams & Nightmares Collection,0.000,1.000,false,false,true
+G3SG1,Dream Glade,Restricted,The Dreams & Nightmares Collection,0.000,1.000,false,false,true
+M4A1-S,Night Terror,Restricted,The Dreams & Nightmares Collection,0.000,0.700,false,false,true
+PP-Bizon,Space Cat,Restricted,The Dreams & Nightmares Collection,0.000,0.670,false,false,true
+USP-S,Ticket to Hell,Restricted,The Dreams & Nightmares Collection,0.000,0.760,false,false,true
+XM1014,Zombie Offensive,Restricted,The Dreams & Nightmares Collection,0.000,0.500,false,false,true
+Dual Berettas,Melondrama,Classified,The Dreams & Nightmares Collection,0.000,1.000,false,false,true
+FAMAS,Rapid Eye Movement,Classified,The Dreams & Nightmares Collection,0.000,1.000,false,false,true
+MP7,Abyssal Apparition,Classified,The Dreams & Nightmares Collection,0.000,1.000,false,false,true
+AK-47,Nightwish,Covert,The Dreams & Nightmares Collection,0.000,1.000,false,false,false
+MP9,Starlight Protector,Covert,The Dreams & Nightmares Collection,0.000,0.800,false,false,false
+G3SG1,Desert Storm,Consumer,The Dust 2 Collection,0.060,0.800,false,false,true
+MP9,Sand Dashed,Consumer,The Dust 2 Collection,0.060,0.800,false,false,true
+Nova,Predator,Consumer,The Dust 2 Collection,0.060,0.800,false,false,true
+P250,Sand Dune,Consumer,The Dust 2 Collection,0.060,0.800,false,false,true
+P90,Sand Spray,Consumer,The Dust 2 Collection,0.060,0.800,false,false,true
+SCAR-20,Sand Mesh,Consumer,The Dust 2 Collection,0.060,0.800,false,false,true
+AK-47,Safari Mesh,Industrial,The Dust 2 Collection,0.060,0.800,false,false,true
+Five-SeveN,Orange Peel,Industrial,The Dust 2 Collection,0.060,0.800,false,false,true
+MAC-10,Palm,Industrial,The Dust 2 Collection,0.060,0.800,false,false,true
+Sawed-Off,Snake Camo,Industrial,The Dust 2 Collection,0.060,0.800,false,false,true
+Tec-9,VariCamo,Industrial,The Dust 2 Collection,0.000,0.600,false,false,true
+M4A1-S,VariCamo,Mil-spec,The Dust 2 Collection,0.000,0.600,false,false,true
+PP-Bizon,Brass,Mil-spec,The Dust 2 Collection,0.000,1.000,false,false,true
+SG 553,Damascus Steel,Mil-spec,The Dust 2 Collection,0.000,1.000,false,false,true
+P2000,Amber Fade,Restricted,The Dust 2 Collection,0.000,0.400,false,false,true
+R8 Revolver,Amber Fade,Classified,The Dust 2 Collection,0.000,0.400,false,false,false
+AK-47,Predator,Industrial,The Dust Collection,0.060,0.800,false,false,true
+M4A4,Desert Storm,Industrial,The Dust Collection,0.060,0.800,false,false,true
+SCAR-20,Palm,Industrial,The Dust Collection,0.060,0.800,false,false,true
+AUG,Copperhead,Mil-spec,The Dust Collection,0.120,0.370,false,false,true
+AWP,Snake Camo,Mil-spec,The Dust Collection,0.060,0.800,false,false,true
+Sawed-Off,Copper,Mil-spec,The Dust Collection,0.000,1.000,false,false,true
+Desert Eagle,Blaze,Restricted,The Dust Collection,0.000,0.080,false,false,false
+Glock-18,Brass,Restricted,The Dust Collection,0.000,1.000,false,false,false
+P2000,Scorpion,Restricted,The Dust Collection,0.000,0.080,false,false,false
+Galil AR,Rocket Pop,Mil-spec,The Falchion Collection,0.000,1.000,false,false,true
+Glock-18,Bunsen Burner,Mil-spec,The Falchion Collection,0.000,0.800,false,false,true
+Nova,Ranger,Mil-spec,The Falchion Collection,0.000,1.000,false,false,true
+P90,Elite Build,Mil-spec,The Falchion Collection,0.000,1.000,false,false,true
+UMP-45,Riot,Mil-spec,The Falchion Collection,0.000,0.700,false,false,true
+USP-S,Torque,Mil-spec,The Falchion Collection,0.000,0.460,false,false,true
+FAMAS,Neural Net,Restricted,The Falchion Collection,0.000,0.600,false,false,true
+M4A4,Evil Daimyo,Restricted,The Falchion Collection,0.000,0.520,false,false,true
+MP9,Ruby Poison Dart,Restricted,The Falchion Collection,0.000,0.500,false,false,true
+Negev,Loudmouth,Restricted,The Falchion Collection,0.140,0.650,false,false,true
+P2000,Handgun,Restricted,The Falchion Collection,0.000,1.000,false,false,true
+CZ75-Auto,Yellow Jacket,Classified,The Falchion Collection,0.000,1.000,false,false,true
+MP7,Nemesis,Classified,The Falchion Collection,0.000,0.320,false,false,true
+SG 553,Cyrex,Classified,The Falchion Collection,0.000,1.000,false,false,true
+AK-47,Aquamarine Revenge,Covert,The Falchion Collection,0.000,1.000,false,false,false
+AWP,Hyper Beast,Covert,The Falchion Collection,0.000,1.000,false,false,false
+M4A4,Choppa,Mil-spec,The Fever Collection,0.000,1.000,false,false,true
+MAG-7,Resupply,Mil-spec,The Fever Collection,0.000,1.000,false,false,true
+MP9,Nexus,Mil-spec,The Fever Collection,0.000,1.000,false,false,true
+MP9,| Nexus,Mil-spec,The Fever Collection,0.000,1.000,false,false,true
+P2000,Sure Grip,Mil-spec,The Fever Collection,0.000,0.900,false,false,true
+SSG 08,Memorial,Mil-spec,The Fever Collection,0.000,1.000,false,false,true
+USP-S,PC-GRN,Mil-spec,The Fever Collection,0.000,0.900,false,false,true
+XM1014,Mockingbird,Mil-spec,The Fever Collection,0.000,1.000,false,false,true
+Desert Eagle,Serpent Strike,Restricted,The Fever Collection,0.000,0.570,false,false,true
+Galil AR,Control,Restricted,The Fever Collection,0.000,0.800,false,false,true
+Nova,Rising Sun,Restricted,The Fever Collection,0.000,1.000,false,false,true
+P90,Wave Breaker,Restricted,The Fever Collection,0.000,0.950,false,false,true
+Zeus x27,Tosai,Restricted,The Fever Collection,0.000,0.700,false,false,true
+AK-47,Searing Rage,Classified,The Fever Collection,0.000,1.000,false,false,true
+Glock-18,Shinobu,Classified,The Fever Collection,0.000,1.000,false,false,true
+UMP-45,K.O. Factory,Classified,The Fever Collection,0.000,1.000,false,false,true
+AWP,Printstream,Covert,The Fever Collection,0.000,1.000,false,false,false
+FAMAS,Bad Trip,Covert,The Fever Collection,0.000,1.000,false,false,false
+Negev,Ultralight,Mil-spec,The Fracture Collection,0.000,0.790,false,false,true
+P2000,Gnarled,Mil-spec,The Fracture Collection,0.000,1.000,false,false,true
+P250,Cassette,Mil-spec,The Fracture Collection,0.000,0.600,false,false,true
+P90,Freight,Mil-spec,The Fracture Collection,0.000,1.000,false,false,true
+PP-Bizon,Runic,Mil-spec,The Fracture Collection,0.000,1.000,false,false,true
+SG 553,Ol' Rusty,Mil-spec,The Fracture Collection,0.000,0.700,false,false,true
+SSG 08,Mainframe 001,Mil-spec,The Fracture Collection,0.000,1.000,false,false,true
+Galil AR,Connexion,Restricted,The Fracture Collection,0.000,0.800,false,false,true
+MAC-10,Allure,Restricted,The Fracture Collection,0.000,1.000,false,false,true
+MAG-7,Monster Call,Restricted,The Fracture Collection,0.000,1.000,false,false,true
+MP5-SD,Kitbash,Restricted,The Fracture Collection,0.000,0.800,false,false,true
+Tec-9,Brother,Restricted,The Fracture Collection,0.000,1.000,false,false,true
+Glock-18,Vogue,Classified,The Fracture Collection,0.000,0.750,false,false,true
+M4A4,Tooth Fairy,Classified,The Fracture Collection,0.000,0.730,false,false,true
+XM1014,Entombed,Classified,The Fracture Collection,0.000,0.500,false,false,true
+AK-47,Legion of Anubis,Covert,The Fracture Collection,0.000,0.700,false,false,false
+Desert Eagle,Printstream,Covert,The Fracture Collection,0.000,0.800,false,false,false
+AUG,Luxe Trim,Mil-spec,The Gallery Collection,0.000,0.900,false,false,true
+Desert Eagle,Calligraffiti,Mil-spec,The Gallery Collection,0.000,1.000,false,false,true
+M249,Hypnosis,Mil-spec,The Gallery Collection,0.000,1.000,false,false,true
+MP5-SD,Statics,Mil-spec,The Gallery Collection,0.000,1.000,false,false,true
+R8 Revolver,Tango,Mil-spec,The Gallery Collection,0.000,0.850,false,false,true
+SCAR-20,Trail Blazer,Mil-spec,The Gallery Collection,0.000,0.700,false,false,true
+USP-S,27,Mil-spec,The Gallery Collection,0.000,1.000,false,false,true
+Dual Berettas,Hydro Strike,Restricted,The Gallery Collection,0.000,0.800,false,false,true
+M4A4,Turbine,Restricted,The Gallery Collection,0.000,0.850,false,false,true
+MAC-10,Saibā Oni,Restricted,The Gallery Collection,0.000,0.660,false,false,true
+P90,Randy Rush,Restricted,The Gallery Collection,0.000,0.750,false,false,true
+SSG 08,Rapid Transit,Restricted,The Gallery Collection,0.000,0.750,false,false,true
+AK-47,The Outsiders,Classified,The Gallery Collection,0.000,0.900,false,false,true
+P250,Epicenter,Classified,The Gallery Collection,0.000,0.800,false,false,true
+UMP-45,Neo-Noir,Classified,The Gallery Collection,0.000,1.000,false,false,true
+Glock-18,Gold Toof,Covert,The Gallery Collection,0.000,0.730,false,false,false
+M4A1-S,Vaporwave,Covert,The Gallery Collection,0.000,0.600,false,false,false
+CZ75-Auto,Imprint,Mil-spec,The Gamma 2 Collection,0.000,1.000,false,false,true
+Five-SeveN,Scumbria,Mil-spec,The Gamma 2 Collection,0.000,1.000,false,false,true
+G3SG1,Ventilator,Mil-spec,The Gamma 2 Collection,0.000,0.450,false,false,true
+Negev,Dazzle,Mil-spec,The Gamma 2 Collection,0.100,0.650,false,false,true
+P90,Grim,Mil-spec,The Gamma 2 Collection,0.000,0.800,false,false,true
+UMP-45,Briefing,Mil-spec,The Gamma 2 Collection,0.000,1.000,false,false,true
+XM1014,Slipstream,Mil-spec,The Gamma 2 Collection,0.000,0.500,false,false,true
+Desert Eagle,Directive,Restricted,The Gamma 2 Collection,0.060,1.000,false,false,true
+Glock-18,Weasel,Restricted,The Gamma 2 Collection,0.000,1.000,false,false,true
+MAG-7,Petroglyph,Restricted,The Gamma 2 Collection,0.000,0.440,false,false,true
+SCAR-20,Powercore,Restricted,The Gamma 2 Collection,0.000,1.000,false,false,true
+SG 553,Triarch,Restricted,The Gamma 2 Collection,0.000,1.000,false,false,true
+AUG,Syd Mead,Classified,The Gamma 2 Collection,0.000,0.800,false,false,true
+MP9,Airlock,Classified,The Gamma 2 Collection,0.000,1.000,false,false,true
+Tec-9,Fuel Injector,Classified,The Gamma 2 Collection,0.000,1.000,false,false,true
+AK-47,Neon Revolution,Covert,The Gamma 2 Collection,0.000,0.800,false,false,false
+FAMAS,Roll Cage,Covert,The Gamma 2 Collection,0.000,1.000,false,false,false
+Five-SeveN,Violent Daimyo,Mil-spec,The Gamma Collection,0.000,0.700,false,false,true
+MAC-10,Carnivore,Mil-spec,The Gamma Collection,0.000,1.000,false,false,true
+Nova,Exo,Mil-spec,The Gamma Collection,0.000,0.500,false,false,true
+P250,Iron Clad,Mil-spec,The Gamma Collection,0.050,0.800,false,false,true
+PP-Bizon,Harvester,Mil-spec,The Gamma Collection,0.000,1.000,false,false,true
+SG 553,Aerial,Mil-spec,The Gamma Collection,0.000,0.600,false,false,true
+Tec-9,Ice Cap,Mil-spec,The Gamma Collection,0.000,0.500,false,false,true
+AUG,Aristocrat,Restricted,The Gamma Collection,0.000,0.660,false,false,true
+AWP,Phobos,Restricted,The Gamma Collection,0.000,0.400,false,false,true
+P90,Chopper,Restricted,The Gamma Collection,0.000,0.600,false,false,true
+R8 Revolver,Reboot,Restricted,The Gamma Collection,0.000,1.000,false,false,true
+Sawed-Off,Limelight,Restricted,The Gamma Collection,0.000,1.000,false,false,true
+M4A4,Desolate Space,Classified,The Gamma Collection,0.000,1.000,false,false,true
+P2000,Imperial Dragon,Classified,The Gamma Collection,0.000,0.630,false,false,true
+SCAR-20,Bloodsport,Classified,The Gamma Collection,0.000,0.450,false,false,true
+Glock-18,Wasteland Rebel,Covert,The Gamma Collection,0.000,0.540,false,false,false
+M4A1-S,Mecha Industries,Covert,The Gamma Collection,0.000,0.800,false,false,false
+AUG,Trigger Discipline,Mil-spec,The Genesis Collection,0.000,1.000,false,false,true
+MAG-7,MAGnitude,Mil-spec,The Genesis Collection,0.000,1.000,false,false,true
+MP5-SD,Focus,Mil-spec,The Genesis Collection,0.000,1.000,false,false,true
+MP9,Broken Record,Mil-spec,The Genesis Collection,0.000,1.000,false,false,true
+P2000,Red Wing,Mil-spec,The Genesis Collection,0.000,1.000,false,false,true
+P250,Bullfrog,Mil-spec,The Genesis Collection,0.000,1.000,false,false,true
+SCAR-20,Caged,Mil-spec,The Genesis Collection,0.000,1.000,false,false,true
+Dual Berettas,Angel Eyes,Restricted,The Genesis Collection,0.000,1.000,false,false,true
+M4A1-S,Liquidation,Restricted,The Genesis Collection,0.000,1.000,false,false,true
+MAC-10,Cat Fight,Restricted,The Genesis Collection,0.000,1.000,false,false,true
+Nova,Ocular,Restricted,The Genesis Collection,0.000,1.000,false,false,true
+UMP-45,Continuum,Restricted,The Genesis Collection,0.000,1.000,false,false,true
+AWP,Ice Coaled,Classified,The Genesis Collection,0.000,1.000,false,false,true
+Glock-18,Mirror Mosaic,Classified,The Genesis Collection,0.000,1.000,false,false,true
+MP7,Smoking Kills,Classified,The Genesis Collection,0.000,1.000,false,false,true
+AK-47,The Oligarch,Covert,The Genesis Collection,0.000,1.000,false,false,false
+M4A4,Full Throttle,Covert,The Genesis Collection,0.000,1.000,false,false,false
+CZ75-Auto,Polymer,Mil-spec,The Glove Collection,0.000,0.500,false,false,true
+Galil AR,Black Sand,Mil-spec,The Glove Collection,0.000,1.000,false,false,true
+Glock-18,Ironwork,Mil-spec,The Glove Collection,0.000,1.000,false,false,true
+MAG-7,Sonar,Mil-spec,The Glove Collection,0.000,0.450,false,false,true
+MP7,Cirrus,Mil-spec,The Glove Collection,0.000,0.750,false,false,true
+MP9,Sand Scale,Mil-spec,The Glove Collection,0.000,0.450,false,false,true
+P2000,Turf,Mil-spec,The Glove Collection,0.000,1.000,false,false,true
+Dual Berettas,Royal Consorts,Restricted,The Glove Collection,0.000,1.000,false,false,true
+G3SG1,Stinger,Restricted,The Glove Collection,0.000,0.700,false,false,true
+M4A1-S,Flashback,Restricted,The Glove Collection,0.000,1.000,false,false,true
+Nova,Gila,Restricted,The Glove Collection,0.000,0.300,false,false,true
+USP-S,Cyrex,Restricted,The Glove Collection,0.000,0.550,false,false,true
+FAMAS,Mecha Industries,Classified,The Glove Collection,0.000,0.500,false,false,true
+P90,Shallow Grave,Classified,The Glove Collection,0.000,0.750,false,false,true
+Sawed-Off,Wasteland Princess,Classified,The Glove Collection,0.000,0.700,false,false,true
+M4A4,Buzz Kill,Covert,The Glove Collection,0.000,0.700,false,false,false
+SSG 08,Dragonfire,Covert,The Glove Collection,0.000,0.500,false,false,false
+AUG,Daedalus,Consumer,The Gods and Monsters Collection,0.000,0.550,false,false,true
+Dual Berettas,Moon in Libra,Consumer,The Gods and Monsters Collection,0.000,0.500,false,false,true
+MP7,Asterion,Consumer,The Gods and Monsters Collection,0.000,0.550,false,false,true
+Nova,Moon in Libra,Consumer,The Gods and Monsters Collection,0.000,0.500,false,false,true
+AWP,Sun in Leo,Industrial,The Gods and Monsters Collection,0.000,0.500,false,false,true
+M249,Shipping Forecast,Industrial,The Gods and Monsters Collection,0.000,0.500,false,false,true
+P2000,Pathfinder,Industrial,The Gods and Monsters Collection,0.000,0.350,false,false,true
+Tec-9,Hades,Industrial,The Gods and Monsters Collection,0.000,1.000,false,false,true
+MP9,Pandora's Box,Mil-spec,The Gods and Monsters Collection,0.000,0.300,false,false,true
+UMP-45,Minotaur's Labyrinth,Mil-spec,The Gods and Monsters Collection,0.000,0.350,false,false,true
+G3SG1,Chronos,Restricted,The Gods and Monsters Collection,0.000,0.400,false,false,true
+M4A1-S,Icarus Fell,Restricted,The Gods and Monsters Collection,0.000,0.100,false,false,true
+M4A4,Poseidon,Classified,The Gods and Monsters Collection,0.000,0.330,false,false,false
+FAMAS,Halftone Wash,Industrial,The Graphic Design Collection,0.000,0.500,false,false,true
+Galil AR,NV,Industrial,The Graphic Design Collection,0.000,0.470,false,false,true
+M249,Spectrogram,Industrial,The Graphic Design Collection,0.000,0.500,false,false,true
+MP7,Astrolabe,Industrial,The Graphic Design Collection,0.000,1.000,false,false,true
+P2000,Coral Halftone,Industrial,The Graphic Design Collection,0.000,0.520,false,false,true
+SSG 08,Halftone Whorl,Industrial,The Graphic Design Collection,0.000,0.500,false,false,true
+AK-47,Crossfade,Mil-spec,The Graphic Design Collection,0.000,0.500,false,false,true
+SCAR-20,Wild Berry,Mil-spec,The Graphic Design Collection,0.000,0.650,false,false,true
+SG 553,Berry Gel Coat,Mil-spec,The Graphic Design Collection,0.000,0.800,false,false,true
+XM1014,Halftone Shift,Mil-spec,The Graphic Design Collection,0.000,0.600,false,false,true
+CZ75-Auto,Slalom,Restricted,The Graphic Design Collection,0.000,0.570,false,false,true
+M4A4,Polysoup,Restricted,The Graphic Design Collection,0.000,0.640,false,false,true
+P90,Attack Vector,Restricted,The Graphic Design Collection,0.000,0.550,false,false,true
+AUG,Lil' Pig,Classified,The Graphic Design Collection,0.000,0.800,false,false,true
+Desert Eagle,Starcade,Classified,The Graphic Design Collection,0.000,0.750,false,false,true
+AWP,CMYK,Covert,The Graphic Design Collection,0.000,0.800,false,false,false
+CZ75-Auto,Honey Paisley,Consumer,The Harlequin Collection,0.000,0.600,false,false,true
+FAMAS,Byproduct,Consumer,The Harlequin Collection,0.000,0.550,false,false,true
+MP9,Bee-Tron,Consumer,The Harlequin Collection,0.000,0.900,false,false,true
+PP-Bizon,Thermal Currents,Consumer,The Harlequin Collection,0.000,0.700,false,false,true
+R8 Revolver,Mauve Aside,Consumer,The Harlequin Collection,0.000,0.800,false,false,true
+SG 553,Safari Print,Consumer,The Harlequin Collection,0.000,0.700,false,false,true
+Sawed-Off,Crimson Batik,Consumer,The Harlequin Collection,0.000,0.700,false,false,true
+MP5-SD,Picnic,Industrial,The Harlequin Collection,0.000,0.750,false,false,true
+MP7,Coral Paisley,Industrial,The Harlequin Collection,0.000,0.650,false,false,true
+SSG 08,Calligrafaux,Industrial,The Harlequin Collection,0.000,1.000,false,false,true
+Tec-9,Banana Leaf,Industrial,The Harlequin Collection,0.000,0.600,false,false,true
+XM1014,XoooM,Industrial,The Harlequin Collection,0.000,0.600,false,false,true
+Five-SeveN,Fraise Crane,Mil-spec,The Harlequin Collection,0.000,0.650,false,false,true
+Galil AR,Sky Mandala,Mil-spec,The Harlequin Collection,0.000,0.700,false,false,true
+UMP-45,Warm Blooded,Mil-spec,The Harlequin Collection,0.000,0.700,false,false,true
+Zeus x27,Earth Mandala,Mil-spec,The Harlequin Collection,0.000,0.660,false,false,true
+AWP,Exothermic,Restricted,The Harlequin Collection,0.000,0.700,false,false,true
+USP-S,Sleeping Potion,Restricted,The Harlequin Collection,0.000,0.700,false,false,true
+M4A1-S,Party Animal,Classified,The Harlequin Collection,0.000,0.600,false,false,false
+Dual Berettas,Heist,Consumer,The Havoc Collection,0.000,0.700,false,false,true
+M249,Predator,Consumer,The Havoc Collection,0.060,0.800,false,false,true
+PP-Bizon,Death Rattle,Consumer,The Havoc Collection,0.080,0.500,false,false,true
+Sawed-Off,Clay Ambush,Consumer,The Havoc Collection,0.000,0.600,false,false,true
+Tec-9,Phoenix Chalk,Consumer,The Havoc Collection,0.000,0.800,false,false,true
+MP7,Vault Heist,Industrial,The Havoc Collection,0.000,0.600,false,false,true
+Nova,Rust Coat,Industrial,The Havoc Collection,0.000,0.800,false,false,true
+R8 Revolver,Phoenix Marker,Industrial,The Havoc Collection,0.000,0.600,false,false,true
+UMP-45,Houndstooth,Industrial,The Havoc Collection,0.000,0.600,false,false,true
+Desert Eagle,Night Heist,Mil-spec,The Havoc Collection,0.000,0.650,false,false,true
+Negev,Phoenix Stencil,Mil-spec,The Havoc Collection,0.000,0.650,false,false,true
+P250,Bengal Tiger,Mil-spec,The Havoc Collection,0.060,0.800,false,false,true
+P90,Tiger Pit,Mil-spec,The Havoc Collection,0.000,0.500,false,false,true
+Galil AR,Phoenix Blacklight,Restricted,The Havoc Collection,0.000,0.700,false,false,true
+Glock-18,Franklin,Restricted,The Havoc Collection,0.000,0.400,false,false,true
+SG 553,Hypnotic,Restricted,The Havoc Collection,0.000,0.080,false,false,true
+AWP,Silk Tiger,Classified,The Havoc Collection,0.000,0.600,false,false,true
+MAC-10,Hot Snakes,Classified,The Havoc Collection,0.000,1.000,false,false,true
+AK-47,X-Ray,Covert,The Havoc Collection,0.000,1.000,false,false,false
+AUG,Amber Slipstream,Mil-spec,The Horizon Collection,0.000,0.550,false,false,true
+Dual Berettas,Shred,Mil-spec,The Horizon Collection,0.000,0.500,false,false,true
+Glock-18,Warhawk,Mil-spec,The Horizon Collection,0.000,1.000,false,false,true
+MP9,Capillary,Mil-spec,The Horizon Collection,0.000,0.700,false,false,true
+P90,Traction,Mil-spec,The Horizon Collection,0.000,1.000,false,false,true
+R8 Revolver,Survivalist,Mil-spec,The Horizon Collection,0.000,0.700,false,false,true
+Tec-9,Snek-9,Mil-spec,The Horizon Collection,0.000,1.000,false,false,true
+AWP,PAW,Restricted,The Horizon Collection,0.000,0.500,false,false,true
+CZ75-Auto,Eco,Restricted,The Horizon Collection,0.000,1.000,false,false,true
+G3SG1,High Seas,Restricted,The Horizon Collection,0.000,0.700,false,false,true
+MP7,Powercore,Restricted,The Horizon Collection,0.000,0.800,false,false,true
+Nova,Toy Soldier,Restricted,The Horizon Collection,0.000,1.000,false,false,true
+FAMAS,Eye of Athena,Classified,The Horizon Collection,0.000,0.700,false,false,true
+M4A1-S,Nightmare,Classified,The Horizon Collection,0.000,1.000,false,false,true
+Sawed-Off,Devourer,Classified,The Horizon Collection,0.000,0.800,false,false,true
+AK-47,Neon Rider,Covert,The Horizon Collection,0.000,0.800,false,false,false
+Desert Eagle,Code Red,Covert,The Horizon Collection,0.000,1.000,false,false,false
+CZ75-Auto,Poison Dart,Mil-spec,The Huntsman Collection,0.000,0.700,false,false,true
+CZ75-Auto,Twist,Mil-spec,The Huntsman Collection,0.000,1.000,false,false,true
+Dual Berettas,Retribution,Mil-spec,The Huntsman Collection,0.000,0.450,false,false,true
+Galil AR,Kami,Mil-spec,The Huntsman Collection,0.000,0.600,false,false,true
+P2000,Pulse,Mil-spec,The Huntsman Collection,0.000,0.600,false,false,true
+P90,Desert Warfare,Mil-spec,The Huntsman Collection,0.000,0.500,false,false,true
+P90,Module,Mil-spec,The Huntsman Collection,0.000,0.350,false,false,true
+SSG 08,Slashed,Mil-spec,The Huntsman Collection,0.150,0.800,false,false,true
+Tec-9,Isaac,Mil-spec,The Huntsman Collection,0.000,1.000,false,false,true
+AUG,Torque,Restricted,The Huntsman Collection,0.000,0.500,false,false,true
+MAC-10,Curse,Restricted,The Huntsman Collection,0.000,0.500,false,false,true
+MAC-10,Tatter,Restricted,The Huntsman Collection,0.000,0.500,false,false,true
+PP-Bizon,Antique,Restricted,The Huntsman Collection,0.000,0.500,false,false,true
+XM1014,Heaven Guard,Restricted,The Huntsman Collection,0.030,0.500,false,false,true
+M4A1-S,Atomic Alloy,Classified,The Huntsman Collection,0.000,0.900,false,false,true
+SCAR-20,Cyrex,Classified,The Huntsman Collection,0.000,0.500,false,false,true
+USP-S,Caiman,Classified,The Huntsman Collection,0.000,0.400,false,false,true
+USP-S,Orion,Classified,The Huntsman Collection,0.000,0.500,false,false,true
+AK-47,Vulcan,Covert,The Huntsman Collection,0.000,0.900,false,false,false
+M4A4,Desert-Strike,Covert,The Huntsman Collection,0.000,0.700,false,false,false
+MAG-7,Sand Dune,Consumer,The Inferno Collection,0.060,0.800,false,false,true
+Nova,Walnut,Consumer,The Inferno Collection,0.060,0.800,false,false,true
+M4A4,Tornado,Industrial,The Inferno Collection,0.060,0.800,false,false,true
+P250,Gunsmoke,Industrial,The Inferno Collection,0.060,0.800,false,false,true
+Dual Berettas,Anodized Navy,Mil-spec,The Inferno Collection,0.000,0.080,false,false,false
+Tec-9,Brass,Mil-spec,The Inferno Collection,0.000,1.000,false,false,false
+AUG,Contractor,Consumer,The Italy Collection,0.060,0.800,false,false,true
+FAMAS,Colony,Consumer,The Italy Collection,0.060,0.800,false,false,true
+Nova,Sand Dune,Consumer,The Italy Collection,0.060,0.800,false,false,true
+PP-Bizon,Sand Dashed,Consumer,The Italy Collection,0.060,0.800,false,false,true
+Tec-9,Groundwater,Consumer,The Italy Collection,0.060,0.800,false,false,true
+Dual Berettas,Stained,Industrial,The Italy Collection,0.000,1.000,false,false,true
+M4A1-S,Boreal Forest,Industrial,The Italy Collection,0.060,0.800,false,false,true
+Nova,Candy Apple,Industrial,The Italy Collection,0.000,0.300,false,false,true
+P2000,Granite Marbleized,Industrial,The Italy Collection,0.060,0.800,false,false,true
+UMP-45,Gunsmoke,Industrial,The Italy Collection,0.060,0.800,false,false,true
+XM1014,CaliCamo,Industrial,The Italy Collection,0.000,0.600,false,false,true
+Glock-18,Candy Apple,Mil-spec,The Italy Collection,0.000,0.300,false,false,true
+MP7,Anodized Navy,Mil-spec,The Italy Collection,0.000,0.080,false,false,true
+Sawed-Off,Full Stop,Mil-spec,The Italy Collection,0.000,0.600,false,false,true
+AWP,Pit Viper,Restricted,The Italy Collection,0.080,0.500,false,false,false
+Dual Berettas,Hideout,Mil-spec,The Kilowatt Collection,0.000,0.700,false,false,true
+MAC-10,Light Box,Mil-spec,The Kilowatt Collection,0.000,1.000,false,false,true
+Nova,Dark Sigil,Mil-spec,The Kilowatt Collection,0.000,0.700,false,false,true
+SSG 08,Dezastre,Mil-spec,The Kilowatt Collection,0.000,1.000,false,false,true
+Tec-9,Slag,Mil-spec,The Kilowatt Collection,0.000,0.900,false,false,true
+UMP-45,Motorized,Mil-spec,The Kilowatt Collection,0.000,0.800,false,false,true
+XM1014,Irezumi,Mil-spec,The Kilowatt Collection,0.000,0.800,false,false,true
+Five-SeveN,Hybrid,Restricted,The Kilowatt Collection,0.000,1.000,false,false,true
+Glock-18,Block-18,Restricted,The Kilowatt Collection,0.000,0.670,false,false,true
+M4A4,Etch Lord,Restricted,The Kilowatt Collection,0.000,1.000,false,false,true
+MP7,Just Smile,Restricted,The Kilowatt Collection,0.000,1.000,false,false,true
+Sawed-Off,Analog Input,Restricted,The Kilowatt Collection,0.000,0.620,false,false,true
+M4A1-S,Black Lotus,Classified,The Kilowatt Collection,0.000,0.700,false,false,true
+USP-S,Jawbreaker,Classified,The Kilowatt Collection,0.000,1.000,false,false,true
+Zeus x27,Olympus,Classified,The Kilowatt Collection,0.000,0.670,false,false,true
+AK-47,Inheritance,Covert,The Kilowatt Collection,0.000,0.800,false,false,false
+AWP,Chrome Cannon,Covert,The Kilowatt Collection,0.000,1.000,false,false,false
+AUG,Storm,Consumer,The Lake Collection,0.060,0.800,false,false,true
+G3SG1,Jungle Dashed,Consumer,The Lake Collection,0.060,0.800,false,false,true
+Galil AR,Sage Spray,Consumer,The Lake Collection,0.060,0.800,false,false,true
+P250,Boreal Forest,Consumer,The Lake Collection,0.060,0.800,false,false,true
+SG 553,Waves Perforated,Consumer,The Lake Collection,0.060,0.800,false,false,true
+XM1014,Blue Spruce,Consumer,The Lake Collection,0.060,0.800,false,false,true
+AWP,Safari Mesh,Industrial,The Lake Collection,0.060,0.800,false,false,true
+Desert Eagle,Mudder,Industrial,The Lake Collection,0.060,0.800,false,false,true
+FAMAS,Cyanospatter,Industrial,The Lake Collection,0.060,0.800,false,false,true
+PP-Bizon,Night Ops,Industrial,The Lake Collection,0.000,0.600,false,false,true
+XM1014,Blue Steel,Industrial,The Lake Collection,0.000,1.000,false,false,true
+P90,Teardown,Mil-spec,The Lake Collection,0.000,0.600,false,false,true
+SG 553,Anodized Navy,Mil-spec,The Lake Collection,0.000,0.080,false,false,true
+USP-S,Night Ops,Mil-spec,The Lake Collection,0.000,0.600,false,false,true
+Dual Berettas,Cobalt Quartz,Restricted,The Lake Collection,0.000,0.400,false,false,false
+MAC-10,Tornado,Consumer,The Militia Collection,0.060,0.800,false,false,true
+PP-Bizon,Forest Leaves,Consumer,The Militia Collection,0.060,0.800,false,false,true
+XM1014,Grassland,Consumer,The Militia Collection,0.060,0.800,false,false,true
+P2000,Grassland Leaves,Industrial,The Militia Collection,0.060,0.800,false,false,true
+Nova,Blaze Orange,Mil-spec,The Militia Collection,0.060,0.800,false,false,true
+Nova,Modern Hunter,Mil-spec,The Militia Collection,0.060,0.800,false,false,true
+P250,Modern Hunter,Mil-spec,The Militia Collection,0.060,0.800,false,false,true
+PP-Bizon,Modern Hunter,Mil-spec,The Militia Collection,0.060,0.800,false,false,true
+XM1014,Blaze Orange,Mil-spec,The Militia Collection,0.060,0.800,false,false,true
+M4A4,Modern Hunter,Restricted,The Militia Collection,0.060,0.800,false,false,true
+SCAR-20,Splash Jam,Classified,The Militia Collection,0.060,0.800,false,false,false
+AUG,Colony,Consumer,The Mirage Collection,0.060,0.800,false,false,true
+Five-SeveN,Contractor,Consumer,The Mirage Collection,0.060,0.800,false,false,true
+G3SG1,Safari Mesh,Consumer,The Mirage Collection,0.060,0.800,false,false,true
+Galil AR,Hunting Blind,Consumer,The Mirage Collection,0.000,0.600,false,false,true
+P250,Bone Mask,Consumer,The Mirage Collection,0.060,0.800,false,false,true
+P90,Scorched,Consumer,The Mirage Collection,0.060,0.800,false,false,true
+Glock-18,Groundwater,Industrial,The Mirage Collection,0.060,0.800,false,false,true
+MP7,Orange Peel,Industrial,The Mirage Collection,0.060,0.800,false,false,true
+Negev,CaliCamo,Industrial,The Mirage Collection,0.000,0.600,false,false,true
+SG 553,Gator Mesh,Industrial,The Mirage Collection,0.000,0.600,false,false,true
+SSG 08,Tropical Storm,Industrial,The Mirage Collection,0.060,0.800,false,false,true
+MAC-10,Amber Fade,Mil-spec,The Mirage Collection,0.000,0.400,false,false,true
+MP9,Hot Rod,Mil-spec,The Mirage Collection,0.000,0.080,false,false,true
+UMP-45,Blaze,Mil-spec,The Mirage Collection,0.000,0.080,false,false,true
+MAG-7,Bulldozer,Restricted,The Mirage Collection,0.060,0.800,false,false,false
+FAMAS,Night Borre,Consumer,The Norse Collection,0.000,0.550,false,false,true
+Galil AR,Tornado,Consumer,The Norse Collection,0.060,0.800,false,false,true
+MP7,Scorched,Consumer,The Norse Collection,0.060,0.800,false,false,true
+SG 553,Barricade,Consumer,The Norse Collection,0.000,0.650,false,false,true
+SSG 08,Red Stone,Consumer,The Norse Collection,0.060,0.500,false,false,true
+Dual Berettas,Pyre,Industrial,The Norse Collection,0.060,0.550,false,false,true
+M4A1-S,Moss Quartz,Industrial,The Norse Collection,0.000,0.500,false,false,true
+MAG-7,Chainmail,Industrial,The Norse Collection,0.000,0.220,false,false,true
+USP-S,Pathfinder,Industrial,The Norse Collection,0.000,0.350,false,false,true
+CZ75-Auto,Emerald Quartz,Mil-spec,The Norse Collection,0.000,0.700,false,false,true
+MAC-10,Copper Borre,Mil-spec,The Norse Collection,0.000,0.500,false,false,true
+XM1014,Frost Borre,Mil-spec,The Norse Collection,0.000,0.500,false,false,true
+AUG,Flame Jörmungandr,Restricted,The Norse Collection,0.000,0.500,false,false,false
+Desert Eagle,Emerald Jörmungandr,Restricted,The Norse Collection,0.000,0.500,false,false,false
+P90,Astral Jörmungandr,Restricted,The Norse Collection,0.000,0.500,false,false,false
+MAG-7,Irradiated Alert,Consumer,The Nuke Collection,0.060,0.800,false,false,true
+PP-Bizon,Irradiated Alert,Consumer,The Nuke Collection,0.060,0.800,false,false,true
+Sawed-Off,Irradiated Alert,Consumer,The Nuke Collection,0.060,0.800,false,false,true
+P90,Fallout Warning,Industrial,The Nuke Collection,0.060,0.800,false,false,true
+UMP-45,Fallout Warning,Industrial,The Nuke Collection,0.060,0.800,false,false,true
+XM1014,Fallout Warning,Industrial,The Nuke Collection,0.060,0.800,false,false,true
+M4A4,Radiation Hazard,Mil-spec,The Nuke Collection,0.060,0.800,false,false,true
+P250,Nuclear Threat,Restricted,The Nuke Collection,0.060,0.800,false,false,false
+Tec-9,Nuclear Threat,Restricted,The Nuke Collection,0.060,0.800,false,false,false
+FAMAS,Contrast Spray,Consumer,The Office Collection,0.060,0.800,false,false,true
+G3SG1,Arctic Camo,Industrial,The Office Collection,0.060,0.800,false,false,true
+Galil AR,Winter Forest,Industrial,The Office Collection,0.060,0.800,false,false,true
+M249,Blizzard Marbleized,Industrial,The Office Collection,0.060,0.800,false,false,true
+MP7,Whiteout,Mil-spec,The Office Collection,0.060,0.800,false,false,false
+P2000,Silver,Mil-spec,The Office Collection,0.000,0.080,false,false,false
+CZ75-Auto,Vendetta,Mil-spec,The Operation Broken Fang Collection,0.000,1.000,false,false,true
+G3SG1,Digital Mesh,Mil-spec,The Operation Broken Fang Collection,0.000,0.800,false,false,true
+Galil AR,Vandal,Mil-spec,The Operation Broken Fang Collection,0.000,1.000,false,false,true
+M249,Deep Relief,Mil-spec,The Operation Broken Fang Collection,0.000,1.000,false,false,true
+MP5-SD,Condition Zero,Mil-spec,The Operation Broken Fang Collection,0.000,1.000,false,false,true
+P250,Contaminant,Mil-spec,The Operation Broken Fang Collection,0.000,0.700,false,false,true
+P90,Cocoa Rampage,Mil-spec,The Operation Broken Fang Collection,0.000,0.600,false,false,true
+AWP,Exoskeleton,Restricted,The Operation Broken Fang Collection,0.000,1.000,false,false,true
+Dual Berettas,Dezastre,Restricted,The Operation Broken Fang Collection,0.000,1.000,false,false,true
+Nova,Clear Polymer,Restricted,The Operation Broken Fang Collection,0.000,1.000,false,false,true
+SSG 08,Parallax,Restricted,The Operation Broken Fang Collection,0.000,1.000,false,false,true
+UMP-45,Gold Bismuth,Restricted,The Operation Broken Fang Collection,0.000,0.700,false,false,true
+Five-SeveN,Fairy Tale,Classified,The Operation Broken Fang Collection,0.020,0.900,false,false,true
+M4A4,Cyber Security,Classified,The Operation Broken Fang Collection,0.000,0.980,false,false,true
+USP-S,Monster Mashup,Classified,The Operation Broken Fang Collection,0.000,0.700,false,false,true
+Glock-18,Neo-Noir,Covert,The Operation Broken Fang Collection,0.000,1.000,false,false,false
+M4A1-S,Printstream,Covert,The Operation Broken Fang Collection,0.000,0.800,false,false,false
+FAMAS,Macabre,Mil-spec,The Operation Hydra Collection,0.000,0.600,false,false,true
+M4A1-S,Briefing,Mil-spec,The Operation Hydra Collection,0.000,0.800,false,false,true
+MAC-10,Aloha,Mil-spec,The Operation Hydra Collection,0.000,0.650,false,false,true
+MAG-7,Hard Water,Mil-spec,The Operation Hydra Collection,0.000,0.450,false,false,true
+Tec-9,Cut Out,Mil-spec,The Operation Hydra Collection,0.000,1.000,false,false,true
+UMP-45,Metal Flowers,Mil-spec,The Operation Hydra Collection,0.000,0.700,false,false,true
+USP-S,Blueprint,Mil-spec,The Operation Hydra Collection,0.000,0.860,false,false,true
+AK-47,Orbit Mk01,Restricted,The Operation Hydra Collection,0.000,0.550,false,false,true
+P2000,Woodsman,Restricted,The Operation Hydra Collection,0.000,0.800,false,false,true
+P250,Red Rock,Restricted,The Operation Hydra Collection,0.000,1.000,false,false,true
+P90,Death Grip,Restricted,The Operation Hydra Collection,0.000,1.000,false,false,true
+SSG 08,Death's Head,Restricted,The Operation Hydra Collection,0.000,0.510,false,false,true
+Dual Berettas,Cobra Strike,Classified,The Operation Hydra Collection,0.000,0.600,false,false,true
+Galil AR,Sugar Rush,Classified,The Operation Hydra Collection,0.000,0.550,false,false,true
+M4A4,Hellfire,Classified,The Operation Hydra Collection,0.000,0.500,false,false,true
+AWP,Oni Taiji,Covert,The Operation Hydra Collection,0.000,0.500,false,false,false
+Five-SeveN,Hyper Beast,Covert,The Operation Hydra Collection,0.000,1.000,false,false,false
+AUG,Plague,Mil-spec,The Operation Riptide Collection,0.000,0.760,false,false,true
+Dual Berettas,Tread,Mil-spec,The Operation Riptide Collection,0.000,1.000,false,false,true
+G3SG1,Keeping Tabs,Mil-spec,The Operation Riptide Collection,0.000,0.700,false,false,true
+MP7,Guerrilla,Mil-spec,The Operation Riptide Collection,0.000,1.000,false,false,true
+PP-Bizon,Lumen,Mil-spec,The Operation Riptide Collection,0.000,0.770,false,false,true
+USP-S,Black Lotus,Mil-spec,The Operation Riptide Collection,0.000,0.900,false,false,true
+XM1014,Watchdog,Mil-spec,The Operation Riptide Collection,0.000,1.000,false,false,true
+FAMAS,ZX Spectron,Restricted,The Operation Riptide Collection,0.000,1.000,false,false,true
+Five-SeveN,Boost Protocol,Restricted,The Operation Riptide Collection,0.000,0.410,false,false,true
+M4A4,Spider Lily,Restricted,The Operation Riptide Collection,0.000,1.000,false,false,true
+MAG-7,BI83 Spectrum,Restricted,The Operation Riptide Collection,0.000,0.600,false,false,true
+MP9,Mount Fuji,Restricted,The Operation Riptide Collection,0.000,0.550,false,false,true
+Glock-18,Snack Attack,Classified,The Operation Riptide Collection,0.000,1.000,false,false,true
+MAC-10,Toybox,Classified,The Operation Riptide Collection,0.000,1.000,false,false,true
+SSG 08,Turbo Peek,Classified,The Operation Riptide Collection,0.000,0.600,false,false,true
+AK-47,Leet Museo,Covert,The Operation Riptide Collection,0.000,0.650,false,false,false
+Desert Eagle,Ocean Drive,Covert,The Operation Riptide Collection,0.000,1.000,false,false,false
+Desert Eagle,Tilted,Industrial,The Overpass 2024 Collection,0.000,0.750,false,false,true
+Five-SeveN,Midnight Paintover,Industrial,The Overpass 2024 Collection,0.000,0.500,false,false,true
+M4A1-S,Wash me plz,Industrial,The Overpass 2024 Collection,0.000,0.580,false,false,true
+MP5-SD,Neon Squeezer,Industrial,The Overpass 2024 Collection,0.200,0.900,false,false,true
+Negev,Wall Bang,Industrial,The Overpass 2024 Collection,0.000,1.000,false,false,true
+P90,Wash me,Industrial,The Overpass 2024 Collection,0.000,0.500,false,false,true
+Galil AR,Metallic Squeezer,Mil-spec,The Overpass 2024 Collection,0.000,0.600,false,false,true
+Glock-18,Teal Graf,Mil-spec,The Overpass 2024 Collection,0.000,0.500,false,false,true
+MAC-10,Pipsqueak,Mil-spec,The Overpass 2024 Collection,0.000,0.900,false,false,true
+Nova,Wurst Hölle,Mil-spec,The Overpass 2024 Collection,0.000,1.000,false,false,true
+AUG,Eye of Zapems,Restricted,The Overpass 2024 Collection,0.000,0.850,false,false,true
+Dual Berettas,Sweet Little Angels,Restricted,The Overpass 2024 Collection,0.000,0.820,false,false,true
+XM1014,Monster Melt,Restricted,The Overpass 2024 Collection,0.000,0.750,false,false,true
+AWP,Crakow!,Classified,The Overpass 2024 Collection,0.000,1.000,false,false,true
+Zeus x27,Dragon Snore,Classified,The Overpass 2024 Collection,0.000,0.800,false,false,true
+AK-47,B the Monster,Covert,The Overpass 2024 Collection,0.000,0.800,false,false,false
+M249,Contrast Spray,Consumer,The Overpass Collection,0.060,0.800,false,false,true
+MAG-7,Storm,Consumer,The Overpass Collection,0.060,0.800,false,false,true
+MP9,Storm,Consumer,The Overpass Collection,0.060,0.800,false,false,true
+Sawed-Off,Sage Spray,Consumer,The Overpass Collection,0.060,0.800,false,false,true
+UMP-45,Scorched,Consumer,The Overpass Collection,0.060,0.800,false,false,true
+Desert Eagle,Urban DDPAT,Industrial,The Overpass Collection,0.060,0.800,false,false,true
+Glock-18,Night,Industrial,The Overpass Collection,0.060,0.800,false,false,true
+MP7,Gunsmoke,Industrial,The Overpass Collection,0.060,0.800,false,false,true
+P2000,Grassland,Industrial,The Overpass Collection,0.060,0.800,false,false,true
+CZ75-Auto,Nitro,Mil-spec,The Overpass Collection,0.060,0.800,false,false,true
+SSG 08,Detour,Mil-spec,The Overpass Collection,0.000,0.430,false,false,true
+XM1014,VariCamo Blue,Mil-spec,The Overpass Collection,0.000,0.500,false,false,true
+AWP,Pink DDPAT,Restricted,The Overpass Collection,0.060,0.800,false,false,true
+USP-S,Road Rash,Restricted,The Overpass Collection,0.000,1.000,false,false,true
+M4A1-S,Master Piece,Classified,The Overpass Collection,0.000,1.000,false,false,false
+MAG-7,Heaven Guard,Mil-spec,The Phoenix Collection,0.000,0.400,false,false,true
+Negev,Terrain,Mil-spec,The Phoenix Collection,0.000,0.450,false,false,true
+Tec-9,Sandstorm,Mil-spec,The Phoenix Collection,0.100,0.700,false,false,true
+UMP-45,Corporal,Mil-spec,The Phoenix Collection,0.050,0.750,false,false,true
+FAMAS,Sergeant,Restricted,The Phoenix Collection,0.100,1.000,false,false,true
+MAC-10,Heat,Restricted,The Phoenix Collection,0.000,1.000,false,false,true
+SG 553,Pulse,Restricted,The Phoenix Collection,0.100,0.600,false,false,true
+USP-S,Guardian,Restricted,The Phoenix Collection,0.000,0.370,false,false,true
+AK-47,Redline,Classified,The Phoenix Collection,0.100,0.700,false,false,true
+Nova,Antique,Classified,The Phoenix Collection,0.000,0.300,false,false,true
+P90,Trigon,Classified,The Phoenix Collection,0.080,0.750,false,false,true
+AUG,Chameleon,Covert,The Phoenix Collection,0.000,0.500,false,false,false
+AWP,Asiimov,Covert,The Phoenix Collection,0.180,1.000,false,false,false
+AUG,Tom Cat,Mil-spec,The Prisma 2 Collection,0.000,0.800,false,false,true
+AWP,Capillary,Mil-spec,The Prisma 2 Collection,0.050,0.700,false,false,true
+CZ75-Auto,Distressed,Mil-spec,The Prisma 2 Collection,0.000,1.000,false,false,true
+Desert Eagle,Blue Ply,Mil-spec,The Prisma 2 Collection,0.000,1.000,false,false,true
+MP5-SD,Desert Strike,Mil-spec,The Prisma 2 Collection,0.000,1.000,false,false,true
+Negev,Prototype,Mil-spec,The Prisma 2 Collection,0.000,0.700,false,false,true
+R8 Revolver,Bone Forged,Mil-spec,The Prisma 2 Collection,0.000,0.600,false,false,true
+P2000,Acid Etched,Restricted,The Prisma 2 Collection,0.000,1.000,false,false,true
+SCAR-20,Enforcer,Restricted,The Prisma 2 Collection,0.000,1.000,false,false,true
+SG 553,Darkwing,Restricted,The Prisma 2 Collection,0.000,1.000,false,false,true
+SSG 08,Fever Dream,Restricted,The Prisma 2 Collection,0.000,0.720,false,false,true
+Sawed-Off,Apocalypto,Restricted,The Prisma 2 Collection,0.000,1.000,false,false,true
+AK-47,Phantom Disruptor,Classified,The Prisma 2 Collection,0.000,0.650,false,false,true
+MAC-10,Disco Tech,Classified,The Prisma 2 Collection,0.000,1.000,false,false,true
+MAG-7,Justice,Classified,The Prisma 2 Collection,0.000,1.000,false,false,true
+Glock-18,Bullet Queen,Covert,The Prisma 2 Collection,0.000,1.000,false,false,false
+M4A1-S,Player Two,Covert,The Prisma 2 Collection,0.000,0.840,false,false,false
+AK-47,Uncharted,Mil-spec,The Prisma Collection,0.000,0.750,false,false,true
+FAMAS,Crypsis,Mil-spec,The Prisma Collection,0.000,0.550,false,false,true
+Galil AR,Akoben,Mil-spec,The Prisma Collection,0.000,0.750,false,false,true
+MAC-10,Whitefish,Mil-spec,The Prisma Collection,0.000,1.000,false,false,true
+MP7,Mischief,Mil-spec,The Prisma Collection,0.100,1.000,false,false,true
+P250,Verdigris,Mil-spec,The Prisma Collection,0.000,0.700,false,false,true
+P90,Off World,Mil-spec,The Prisma Collection,0.000,0.750,false,false,true
+AWP,Atheris,Restricted,The Prisma Collection,0.000,1.000,false,false,true
+Desert Eagle,Light Rail,Restricted,The Prisma Collection,0.000,0.900,false,false,true
+MP5-SD,Gauss,Restricted,The Prisma Collection,0.000,1.000,false,false,true
+Tec-9,Bamboozle,Restricted,The Prisma Collection,0.000,0.800,false,false,true
+UMP-45,Moonrise,Restricted,The Prisma Collection,0.000,0.400,false,false,true
+AUG,Momentum,Classified,The Prisma Collection,0.050,1.000,false,false,true
+R8 Revolver,Skull Crusher,Classified,The Prisma Collection,0.250,0.800,false,false,true
+XM1014,Incinegator,Classified,The Prisma Collection,0.140,0.650,false,false,true
+Five-SeveN,Angry Mob,Covert,The Prisma Collection,0.000,0.700,false,false,false
+M4A4,The Emperor,Covert,The Prisma Collection,0.000,0.800,false,false,false
+CZ75-Auto,Pink Pearl,Consumer,The Radiant Collection,0.000,0.700,false,false,true
+Dual Berettas,BorDeux,Consumer,The Radiant Collection,0.000,0.800,false,false,true
+Five-SeveN,Autumn Thicket,Consumer,The Radiant Collection,0.000,0.640,false,false,true
+G3SG1,Red Jasper,Consumer,The Radiant Collection,0.000,0.640,false,false,true
+MAC-10,Bronzer,Consumer,The Radiant Collection,0.000,0.800,false,false,true
+MP7,Short Ochre,Consumer,The Radiant Collection,0.000,0.750,false,false,true
+MP9,Multi-Terrain,Consumer,The Radiant Collection,0.000,0.600,false,false,true
+Nova,Marsh Grass,Consumer,The Radiant Collection,0.000,0.550,false,false,true
+P90,Desert Halftone,Consumer,The Radiant Collection,0.000,0.650,false,false,true
+PP-Bizon,Wood Block Camo,Consumer,The Radiant Collection,0.000,0.600,false,false,true
+SCAR-20,Short Ochre,Consumer,The Radiant Collection,0.000,0.750,false,false,true
+XM1014,Canvas Cloud,Consumer,The Radiant Collection,0.000,0.600,false,false,true
+FAMAS,Grey Ghost,Industrial,The Radiant Collection,0.000,0.640,false,false,true
+Galil AR,O-Ranger,Industrial,The Radiant Collection,0.000,0.750,false,false,true
+M4A4,Steel Work,Industrial,The Radiant Collection,0.000,0.700,false,false,true
+P250,Sedimentary,Industrial,The Radiant Collection,0.000,0.680,false,false,true
+SG 553,Basket Halftone,Industrial,The Radiant Collection,0.000,0.600,false,false,true
+Tec-9,Citric Acid,Industrial,The Radiant Collection,0.000,0.600,false,false,true
+AWP,Arsenic Spill,Mil-spec,The Radiant Collection,0.000,0.500,false,false,true
+Glock-18,Coral Bloom,Mil-spec,The Radiant Collection,0.000,0.750,false,false,true
+M4A1-S,Rose Hex,Mil-spec,The Radiant Collection,0.000,0.500,false,false,true
+MP9,Shredded,Mil-spec,The Radiant Collection,0.000,0.600,false,false,true
+P250,Red Tide,Mil-spec,The Radiant Collection,0.000,0.750,false,false,true
+SSG 08,Blush Pour,Mil-spec,The Radiant Collection,0.000,0.680,false,false,true
+Desert Eagle,Mulberry,Restricted,The Radiant Collection,0.000,0.750,false,false,true
+M4A1-S,Glitched Paint,Restricted,The Radiant Collection,0.000,0.670,false,false,true
+USP-S,Bleeding Edge,Restricted,The Radiant Collection,0.000,0.600,false,false,true
+AK-47,Nouveau Rouge,Classified,The Radiant Collection,0.000,1.000,false,false,false
+FAMAS,Meow 36,Mil-spec,The Recoil Collection,0.000,1.000,false,false,true
+Galil AR,Destroyer,Mil-spec,The Recoil Collection,0.000,0.700,false,false,true
+Glock-18,Winterized,Mil-spec,The Recoil Collection,0.000,1.000,false,false,true
+M4A4,Poly Mag,Mil-spec,The Recoil Collection,0.000,1.000,false,false,true
+MAC-10,Monkeyflage,Mil-spec,The Recoil Collection,0.000,1.000,false,false,true
+Negev,Drop Me,Mil-spec,The Recoil Collection,0.000,1.000,false,false,true
+UMP-45,Roadblock,Mil-spec,The Recoil Collection,0.000,1.000,false,false,true
+Dual Berettas,Flora Carnivora,Restricted,The Recoil Collection,0.000,1.000,false,false,true
+M249,Downtown,Restricted,The Recoil Collection,0.000,0.650,false,false,true
+P90,Vent Rush,Restricted,The Recoil Collection,0.000,0.700,false,false,true
+R8 Revolver,Crazy 8,Restricted,The Recoil Collection,0.000,1.000,false,false,true
+SG 553,Dragon Tech,Restricted,The Recoil Collection,0.000,0.700,false,false,true
+AK-47,Ice Coaled,Classified,The Recoil Collection,0.000,0.770,false,false,true
+P250,Visions,Classified,The Recoil Collection,0.000,0.700,false,false,true
+Sawed-Off,Kiss♥Love,Classified,The Recoil Collection,0.000,1.000,false,false,true
+AWP,Chromatic Aberration,Covert,The Recoil Collection,0.000,0.700,false,false,false
+USP-S,Printstream,Covert,The Recoil Collection,0.000,0.850,false,false,false
+MAG-7,Insomnia,Mil-spec,The Revolution Collection,0.000,1.000,false,false,true
+MP5-SD,Liquidation,Mil-spec,The Revolution Collection,0.000,1.000,false,false,true
+MP9,Featherweight,Mil-spec,The Revolution Collection,0.000,1.000,false,false,true
+P250,Re.built,Mil-spec,The Revolution Collection,0.000,0.900,false,false,true
+SCAR-20,Fragments,Mil-spec,The Revolution Collection,0.000,0.780,false,false,true
+SG 553,Cyberforce,Mil-spec,The Revolution Collection,0.000,0.900,false,false,true
+Tec-9,Rebel,Mil-spec,The Revolution Collection,0.000,1.000,false,false,true
+Glock-18,Umbral Rabbit,Restricted,The Revolution Collection,0.000,0.750,false,false,true
+M4A1-S,Emphorosaur-S,Restricted,The Revolution Collection,0.000,0.800,false,false,true
+MAC-10,Sakkaku,Restricted,The Revolution Collection,0.210,0.790,false,false,true
+P90,Neoqueen,Restricted,The Revolution Collection,0.000,0.600,false,false,true
+R8 Revolver,Banana Cannon,Restricted,The Revolution Collection,0.000,1.000,false,false,true
+AWP,Duality,Classified,The Revolution Collection,0.000,0.800,false,false,true
+P2000,Wicked Sick,Classified,The Revolution Collection,0.000,1.000,false,false,true
+UMP-45,Wild Child,Classified,The Revolution Collection,0.000,1.000,false,false,true
+AK-47,Head Shot,Covert,The Revolution Collection,0.000,1.000,false,false,false
+M4A4,Temukau,Covert,The Revolution Collection,0.000,0.800,false,false,false
+AUG,Ricochet,Mil-spec,The Revolver Case Collection,0.000,0.800,false,false,true
+Desert Eagle,Corinthian,Mil-spec,The Revolver Case Collection,0.000,0.440,false,false,true
+P2000,Imperial,Mil-spec,The Revolver Case Collection,0.000,0.200,false,false,true
+R8 Revolver,Crimson Web,Mil-spec,The Revolver Case Collection,0.060,0.800,false,false,true
+SCAR-20,Outbreak,Mil-spec,The Revolver Case Collection,0.000,0.500,false,false,true
+Sawed-Off,Yorick,Mil-spec,The Revolver Case Collection,0.000,1.000,false,false,true
+Five-SeveN,Retrobution,Restricted,The Revolver Case Collection,0.000,1.000,false,false,true
+Negev,Power Loader,Restricted,The Revolver Case Collection,0.000,1.000,false,false,true
+PP-Bizon,Fuel Rod,Restricted,The Revolver Case Collection,0.000,1.000,false,false,true
+SG 553,Tiger Moth,Restricted,The Revolver Case Collection,0.000,1.000,false,false,true
+Tec-9,Avalanche,Restricted,The Revolver Case Collection,0.000,1.000,false,false,true
+XM1014,Teclu Burner,Restricted,The Revolver Case Collection,0.000,0.650,false,false,true
+AK-47,Point Disarray,Classified,The Revolver Case Collection,0.000,0.670,false,false,true
+G3SG1,The Executioner,Classified,The Revolver Case Collection,0.140,0.850,false,false,true
+P90,Shapewood,Classified,The Revolver Case Collection,0.000,1.000,false,false,true
+M4A4,Royal Paladin,Covert,The Revolver Case Collection,0.000,0.800,false,false,false
+R8 Revolver,Fade,Covert,The Revolver Case Collection,0.000,0.400,false,false,false
+G3SG1,Orange Kimono,Consumer,The Rising Sun Collection,0.000,0.800,false,false,true
+P250,Mint Kimono,Consumer,The Rising Sun Collection,0.000,0.800,false,false,true
+PP-Bizon,Bamboo Print,Consumer,The Rising Sun Collection,0.000,0.800,false,false,true
+Sawed-Off,Bamboo Shadow,Consumer,The Rising Sun Collection,0.000,0.600,false,false,true
+Tec-9,Bamboo Forest,Consumer,The Rising Sun Collection,0.000,0.600,false,false,true
+Desert Eagle,Midnight Storm,Industrial,The Rising Sun Collection,0.000,0.750,false,false,true
+P250,Crimson Kimono,Industrial,The Rising Sun Collection,0.000,0.800,false,false,true
+Galil AR,Aqua Terrace,Mil-spec,The Rising Sun Collection,0.000,0.700,false,false,true
+MAG-7,Counter Terrace,Mil-spec,The Rising Sun Collection,0.000,0.650,false,false,true
+Tec-9,Terrace,Mil-spec,The Rising Sun Collection,0.000,1.000,false,false,true
+Desert Eagle,Sunset Storm 壱,Restricted,The Rising Sun Collection,0.000,0.750,false,false,true
+Five-SeveN,Neon Kimono,Restricted,The Rising Sun Collection,0.000,0.800,false,false,true
+M4A4,Daybreak,Restricted,The Rising Sun Collection,0.000,0.600,false,false,true
+AK-47,Hydroponic,Classified,The Rising Sun Collection,0.000,0.800,false,false,true
+AUG,Akihabara Accept,Covert,The Rising Sun Collection,0.000,1.000,false,false,false
+Dual Berettas,Contractor,Consumer,The Safehouse Collection,0.060,0.800,false,false,true
+MP7,Army Recon,Consumer,The Safehouse Collection,0.060,0.800,false,false,true
+SCAR-20,Contractor,Consumer,The Safehouse Collection,0.060,0.800,false,false,true
+SSG 08,Blue Spruce,Consumer,The Safehouse Collection,0.060,0.800,false,false,true
+Tec-9,Army Mesh,Consumer,The Safehouse Collection,0.000,0.600,false,false,true
+AUG,Condemned,Industrial,The Safehouse Collection,0.060,0.800,false,false,true
+G3SG1,VariCamo,Industrial,The Safehouse Collection,0.000,0.600,false,false,true
+Galil AR,VariCamo,Industrial,The Safehouse Collection,0.000,0.600,false,false,true
+M249,Gator Mesh,Industrial,The Safehouse Collection,0.000,0.600,false,false,true
+MP9,Orange Peel,Industrial,The Safehouse Collection,0.060,0.800,false,false,true
+USP-S,Forest Leaves,Industrial,The Safehouse Collection,0.060,0.800,false,false,true
+FAMAS,Teardown,Mil-spec,The Safehouse Collection,0.000,0.600,false,false,true
+Five-SeveN,Silver Quartz,Mil-spec,The Safehouse Collection,0.000,0.400,false,false,true
+SSG 08,Acid Fade,Mil-spec,The Safehouse Collection,0.000,0.030,false,false,true
+M4A1-S,Nitro,Restricted,The Safehouse Collection,0.060,0.800,false,false,false
+Dual Berettas,Dualing Dragons,Mil-spec,The Shadow Collection,0.000,1.000,false,false,true
+FAMAS,Survivor Z,Mil-spec,The Shadow Collection,0.000,0.600,false,false,true
+Glock-18,Wraiths,Mil-spec,The Shadow Collection,0.000,0.800,false,false,true
+MAC-10,Rangeen,Mil-spec,The Shadow Collection,0.000,0.500,false,false,true
+MAG-7,Cobalt Core,Mil-spec,The Shadow Collection,0.000,0.500,false,false,true
+SCAR-20,Green Marine,Mil-spec,The Shadow Collection,0.000,0.800,false,false,true
+XM1014,Scumbria,Mil-spec,The Shadow Collection,0.000,1.000,false,false,true
+Galil AR,Stone Cold,Restricted,The Shadow Collection,0.000,0.900,false,false,true
+M249,Nebula Crusader,Restricted,The Shadow Collection,0.000,1.000,false,false,true
+MP7,Special Delivery,Restricted,The Shadow Collection,0.000,0.620,false,false,true
+P250,Wingshot,Restricted,The Shadow Collection,0.000,0.900,false,false,true
+AK-47,Frontside Misty,Classified,The Shadow Collection,0.020,0.870,false,false,true
+G3SG1,Flux,Classified,The Shadow Collection,0.000,0.900,false,false,true
+SSG 08,Big Iron,Classified,The Shadow Collection,0.000,0.640,false,false,true
+M4A1-S,Golden Coil,Covert,The Shadow Collection,0.000,1.000,false,false,false
+USP-S,Kill Confirmed,Covert,The Shadow Collection,0.000,1.000,false,false,false
+Dual Berettas,Balance,Mil-spec,The Shattered Web Collection,0.000,1.000,false,false,true
+G3SG1,Black Sand,Mil-spec,The Shattered Web Collection,0.000,0.800,false,false,true
+M249,Warbird,Mil-spec,The Shattered Web Collection,0.050,0.650,false,false,true
+MP5-SD,Acid Wash,Mil-spec,The Shattered Web Collection,0.000,0.680,false,false,true
+Nova,Plume,Mil-spec,The Shattered Web Collection,0.000,0.800,false,false,true
+R8 Revolver,Memento,Mil-spec,The Shattered Web Collection,0.000,0.800,false,false,true
+SCAR-20,Torn,Mil-spec,The Shattered Web Collection,0.000,0.450,false,false,true
+AK-47,Rat Rod,Restricted,The Shattered Web Collection,0.000,1.000,false,false,true
+AUG,Arctic Wolf,Restricted,The Shattered Web Collection,0.000,0.700,false,false,true
+MP7,Neon Ply,Restricted,The Shattered Web Collection,0.000,1.000,false,false,true
+P2000,Obsidian,Restricted,The Shattered Web Collection,0.000,1.000,false,false,true
+PP-Bizon,Embargo,Restricted,The Shattered Web Collection,0.000,1.000,false,false,true
+SG 553,Colony IV,Classified,The Shattered Web Collection,0.000,1.000,false,false,true
+SSG 08,Bloodshot,Classified,The Shattered Web Collection,0.140,0.600,false,false,true
+Tec-9,Decimator,Classified,The Shattered Web Collection,0.000,0.750,false,false,true
+AWP,Containment Breach,Covert,The Shattered Web Collection,0.000,1.000,false,false,false
+MAC-10,Stalker,Covert,The Shattered Web Collection,0.000,1.000,false,false,false
+CZ75-Auto,Circaetus,Mil-spec,The Snakebite Collection,0.000,0.900,false,false,true
+Glock-18,Clear Polymer,Mil-spec,The Snakebite Collection,0.000,1.000,false,false,true
+M249,O.S.I.P.R.,Mil-spec,The Snakebite Collection,0.000,0.700,false,false,true
+Nova,Windblown,Mil-spec,The Snakebite Collection,0.000,0.500,false,false,true
+R8 Revolver,Junk Yard,Mil-spec,The Snakebite Collection,0.000,1.000,false,false,true
+SG 553,Heavy Metal,Mil-spec,The Snakebite Collection,0.000,1.000,false,false,true
+UMP-45,Oscillator,Mil-spec,The Snakebite Collection,0.000,0.500,false,false,true
+AK-47,Slate,Restricted,The Snakebite Collection,0.000,1.000,false,false,true
+Desert Eagle,Trigger Discipline,Restricted,The Snakebite Collection,0.000,0.970,false,false,true
+MAC-10,Button Masher,Restricted,The Snakebite Collection,0.000,1.000,false,false,true
+Negev,dev_texture,Restricted,The Snakebite Collection,0.000,0.650,false,false,true
+P250,Cyber Shell,Restricted,The Snakebite Collection,0.000,0.850,false,false,true
+Galil AR,Chromatic Aberration,Classified,The Snakebite Collection,0.000,1.000,false,false,true
+MP9,Food Chain,Classified,The Snakebite Collection,0.000,1.000,false,false,true
+XM1014,XOXO,Classified,The Snakebite Collection,0.000,0.900,false,false,true
+M4A4,In Living Color,Covert,The Snakebite Collection,0.000,0.790,false,false,false
+USP-S,The Traitor,Covert,The Snakebite Collection,0.000,1.000,false,false,false
+AUG,Triqua,Mil-spec,The Spectrum 2 Collection,0.000,1.000,false,false,true
+G3SG1,Hunter,Mil-spec,The Spectrum 2 Collection,0.000,1.000,false,false,true
+Glock-18,Off World,Mil-spec,The Spectrum 2 Collection,0.000,1.000,false,false,true
+MAC-10,Oceanic,Mil-spec,The Spectrum 2 Collection,0.000,0.600,false,false,true
+SCAR-20,Jungle Slipstream,Mil-spec,The Spectrum 2 Collection,0.000,0.500,false,false,true
+Sawed-Off,Morris,Mil-spec,The Spectrum 2 Collection,0.000,1.000,false,false,true
+Tec-9,Cracked Opal,Mil-spec,The Spectrum 2 Collection,0.000,1.000,false,false,true
+CZ75-Auto,Tacticat,Restricted,The Spectrum 2 Collection,0.000,0.700,false,false,true
+MP9,Goo,Restricted,The Spectrum 2 Collection,0.000,0.600,false,false,true
+SG 553,Phantom,Restricted,The Spectrum 2 Collection,0.000,0.600,false,false,true
+UMP-45,Exposure,Restricted,The Spectrum 2 Collection,0.000,0.550,false,false,true
+XM1014,Ziggy,Restricted,The Spectrum 2 Collection,0.000,0.720,false,false,true
+M4A1-S,Leaded Glass,Classified,The Spectrum 2 Collection,0.000,0.700,false,false,true
+PP-Bizon,High Roller,Classified,The Spectrum 2 Collection,0.000,1.000,false,false,true
+R8 Revolver,Llama Cannon,Classified,The Spectrum 2 Collection,0.030,0.700,false,false,true
+AK-47,The Empress,Covert,The Spectrum 2 Collection,0.000,1.000,false,false,false
+P250,See Ya Later,Covert,The Spectrum 2 Collection,0.000,0.700,false,false,false
+Desert Eagle,Oxide Blaze,Mil-spec,The Spectrum Collection,0.000,0.500,false,false,true
+Five-SeveN,Capillary,Mil-spec,The Spectrum Collection,0.000,0.700,false,false,true
+MP7,Akoben,Mil-spec,The Spectrum Collection,0.000,0.700,false,false,true
+P250,Ripple,Mil-spec,The Spectrum Collection,0.000,0.500,false,false,true
+PP-Bizon,Jungle Slipstream,Mil-spec,The Spectrum Collection,0.000,0.500,false,false,true
+SCAR-20,Blueprint,Mil-spec,The Spectrum Collection,0.000,0.750,false,false,true
+Sawed-Off,Zander,Mil-spec,The Spectrum Collection,0.050,1.000,false,false,true
+Galil AR,Crimson Tsunami,Restricted,The Spectrum Collection,0.000,0.550,false,false,true
+M249,Emerald Poison Dart,Restricted,The Spectrum Collection,0.000,0.450,false,false,true
+MAC-10,Last Dive,Restricted,The Spectrum Collection,0.000,0.520,false,false,true
+UMP-45,Scaffold,Restricted,The Spectrum Collection,0.000,1.000,false,false,true
+XM1014,Seasons,Restricted,The Spectrum Collection,0.000,0.500,false,false,true
+AWP,Fever Dream,Classified,The Spectrum Collection,0.000,0.550,false,false,true
+CZ75-Auto,Xiangliu,Classified,The Spectrum Collection,0.000,0.560,false,false,true
+M4A1-S,Decimator,Classified,The Spectrum Collection,0.000,0.850,false,false,true
+AK-47,Bloodsport,Covert,The Spectrum Collection,0.000,0.450,false,false,false
+USP-S,Neo-Noir,Covert,The Spectrum Collection,0.000,0.700,false,false,false
+AK-47,Olive Polycam,Industrial,The Sport & Field Collection,0.000,0.500,false,false,true
+FAMAS,Half Sleeve,Industrial,The Sport & Field Collection,0.000,1.000,false,false,true
+MAG-7,Wildwood,Industrial,The Sport & Field Collection,0.000,0.700,false,false,true
+MP5-SD,Savannah Halftone,Industrial,The Sport & Field Collection,0.250,0.750,false,false,true
+PP-Bizon,Cold Cell,Industrial,The Sport & Field Collection,0.000,0.400,false,false,true
+Tec-9,Tiger Stencil,Industrial,The Sport & Field Collection,0.000,0.600,false,false,true
+Nova,Yorkshire,Mil-spec,The Sport & Field Collection,0.000,1.000,false,false,true
+P250,Small Game,Mil-spec,The Sport & Field Collection,0.000,0.700,false,false,true
+SSG 08,Zeno,Mil-spec,The Sport & Field Collection,0.000,0.700,false,false,true
+USP-S,Alpine Camo,Mil-spec,The Sport & Field Collection,0.000,0.680,false,false,true
+Five-SeveN,Heat Treated,Restricted,The Sport & Field Collection,0.000,1.000,false,false,true
+MP9,Arctic Tri-Tone,Restricted,The Sport & Field Collection,0.000,0.600,false,false,true
+UMP-45,Crimson Foil,Restricted,The Sport & Field Collection,0.000,0.680,false,false,true
+Galil AR,Rainbow Spoon,Classified,The Sport & Field Collection,0.000,0.550,false,false,true
+Glock-18,AXIA,Classified,The Sport & Field Collection,0.000,0.700,false,false,true
+M4A1-S,Fade,Covert,The Sport & Field Collection,0.000,0.080,false,false,false
+M249,Jungle,Consumer,The St. Marc Collection,0.060,0.800,false,false,true
+MAC-10,Surfwood,Consumer,The St. Marc Collection,0.000,0.500,false,false,true
+MP5-SD,Bamboo Garden,Consumer,The St. Marc Collection,0.000,0.550,false,false,true
+PP-Bizon,Seabird,Consumer,The St. Marc Collection,0.000,0.500,false,false,true
+Sawed-Off,Jungle Thicket,Consumer,The St. Marc Collection,0.000,0.500,false,false,true
+M4A4,Dark Blossom,Industrial,The St. Marc Collection,0.000,0.500,false,false,true
+P90,Sunset Lily,Industrial,The St. Marc Collection,0.000,0.500,false,false,true
+Tec-9,Rust Leaf,Industrial,The St. Marc Collection,0.000,0.500,false,false,true
+XM1014,Banana Leaf,Industrial,The St. Marc Collection,0.000,0.600,false,false,true
+FAMAS,Sundown,Mil-spec,The St. Marc Collection,0.000,0.600,false,false,true
+MP7,Teal Blossom,Mil-spec,The St. Marc Collection,0.000,0.500,false,false,true
+UMP-45,Day Lily,Mil-spec,The St. Marc Collection,0.000,0.550,false,false,true
+AUG,Midnight Lily,Restricted,The St. Marc Collection,0.000,0.500,false,false,false
+Glock-18,Synth Leaf,Restricted,The St. Marc Collection,0.000,0.700,false,false,false
+SSG 08,Sea Calico,Restricted,The St. Marc Collection,0.000,0.500,false,false,false
+AUG,Steel Sentinel,Industrial,The Train 2025 Collection,0.000,1.000,false,false,true
+CZ75-Auto,Copper Fiber,Industrial,The Train 2025 Collection,0.000,0.560,false,false,true
+Galil AR,Green Apple,Industrial,The Train 2025 Collection,0.000,0.300,false,false,true
+Nova,Rain Station,Industrial,The Train 2025 Collection,0.000,0.350,false,false,true
+P250,Constructivist,Industrial,The Train 2025 Collection,0.000,0.350,false,false,true
+P90,Straight Dimes,Industrial,The Train 2025 Collection,0.000,1.000,false,false,true
+FAMAS,2A2F,Mil-spec,The Train 2025 Collection,0.000,0.860,false,false,true
+Glock-18,Green Line,Mil-spec,The Train 2025 Collection,0.000,1.000,false,false,true
+UMP-45,Late Night Transit,Mil-spec,The Train 2025 Collection,0.000,1.000,false,false,true
+XM1014,Run Run Run,Mil-spec,The Train 2025 Collection,0.000,0.750,false,false,true
+MAC-10,Derailment,Restricted,The Train 2025 Collection,0.000,0.700,false,false,true
+Tec-9,Whiteout,Restricted,The Train 2025 Collection,0.060,1.000,false,false,true
+Zeus x27,Charged Up,Restricted,The Train 2025 Collection,0.000,1.000,false,false,true
+M4A4,Hellish,Classified,The Train 2025 Collection,0.000,1.000,false,false,true
+MP9,Latte Rush,Classified,The Train 2025 Collection,0.000,1.000,false,false,true
+AWP,LongDog,Covert,The Train 2025 Collection,0.000,1.000,false,false,false
+Dual Berettas,Colony,Consumer,The Train Collection,0.060,0.800,false,false,true
+Five-SeveN,Forest Night,Consumer,The Train Collection,0.060,0.800,false,false,true
+G3SG1,Polar Camo,Consumer,The Train Collection,0.060,0.800,false,false,true
+Nova,Polar Mesh,Consumer,The Train Collection,0.060,0.800,false,false,true
+PP-Bizon,Urban Dashed,Consumer,The Train Collection,0.060,0.800,false,false,true
+UMP-45,Urban DDPAT,Consumer,The Train Collection,0.060,0.800,false,false,true
+M4A4,Urban DDPAT,Industrial,The Train Collection,0.060,0.800,false,false,true
+MAC-10,Candy Apple,Industrial,The Train Collection,0.000,0.300,false,false,true
+MAG-7,Metallic DDPAT,Industrial,The Train Collection,0.000,0.080,false,false,true
+P250,Metallic DDPAT,Industrial,The Train Collection,0.000,0.080,false,false,true
+P90,Ash Wood,Industrial,The Train Collection,0.000,0.450,false,false,true
+SCAR-20,Carbon Fiber,Industrial,The Train Collection,0.000,0.120,false,false,true
+Desert Eagle,Urban Rubble,Mil-spec,The Train Collection,0.000,0.500,false,false,true
+Sawed-Off,Amber Fade,Mil-spec,The Train Collection,0.000,0.400,false,false,true
+Tec-9,Red Quartz,Restricted,The Train Collection,0.000,0.400,false,false,false
+Five-SeveN,Urban Hazard,Mil-spec,The Vanguard Collection,0.000,0.250,false,false,true
+G3SG1,Murky,Mil-spec,The Vanguard Collection,0.000,0.250,false,false,true
+MAG-7,Firestarter,Mil-spec,The Vanguard Collection,0.060,0.490,false,false,true
+MP9,Dart,Mil-spec,The Vanguard Collection,0.000,0.460,false,false,true
+UMP-45,Delusion,Mil-spec,The Vanguard Collection,0.060,0.350,false,false,true
+Glock-18,Grinder,Restricted,The Vanguard Collection,0.020,0.250,false,false,true
+M4A1-S,Basilisk,Restricted,The Vanguard Collection,0.000,0.680,false,false,true
+M4A4,Griffin,Restricted,The Vanguard Collection,0.000,0.800,false,false,true
+Sawed-Off,Highwayman,Restricted,The Vanguard Collection,0.000,1.000,false,false,true
+P250,Cartel,Classified,The Vanguard Collection,0.000,0.750,false,false,true
+SCAR-20,Cardiac,Classified,The Vanguard Collection,0.000,1.000,false,false,true
+XM1014,Tranquility,Classified,The Vanguard Collection,0.000,0.500,false,false,true
+AK-47,Wasteland Rebel,Covert,The Vanguard Collection,0.050,0.700,false,false,false
+P2000,Fire Elemental,Covert,The Vanguard Collection,0.000,0.600,false,false,false
+MAC-10,Urban DDPAT,Consumer,The Vertigo Collection,0.060,0.800,false,false,true
+XM1014,Urban Perforated,Consumer,The Vertigo Collection,0.060,0.800,false,false,true
+PP-Bizon,Carbon Fiber,Industrial,The Vertigo Collection,0.000,0.120,false,false,true
+AK-47,Black Laminate,Mil-spec,The Vertigo Collection,0.060,0.800,false,false,true
+P90,Glacier Mesh,Mil-spec,The Vertigo Collection,0.060,0.800,false,false,true
+Dual Berettas,Demolition,Restricted,The Vertigo Collection,0.260,0.600,false,false,false
+Dual Berettas,Cartel,Mil-spec,The Wildfire Collection,0.000,1.000,false,false,true
+MAC-10,Lapis Gator,Mil-spec,The Wildfire Collection,0.000,0.500,false,false,true
+PP-Bizon,Photic Zone,Mil-spec,The Wildfire Collection,0.000,1.000,false,false,true
+SSG 08,Necropos,Mil-spec,The Wildfire Collection,0.000,1.000,false,false,true
+Tec-9,Jambiya,Mil-spec,The Wildfire Collection,0.000,1.000,false,false,true
+USP-S,Lead Conduit,Mil-spec,The Wildfire Collection,0.000,1.000,false,false,true
+FAMAS,Valence,Restricted,The Wildfire Collection,0.000,0.800,false,false,true
+Five-SeveN,Triumvirate,Restricted,The Wildfire Collection,0.000,0.610,false,false,true
+Glock-18,Royal Legion,Restricted,The Wildfire Collection,0.000,1.000,false,false,true
+MAG-7,Praetorian,Restricted,The Wildfire Collection,0.000,0.450,false,false,true
+MP7,Impire,Restricted,The Wildfire Collection,0.000,0.400,false,false,true
+AWP,Elite Build,Classified,The Wildfire Collection,0.000,1.000,false,false,true
+Desert Eagle,Kumicho Dragon,Classified,The Wildfire Collection,0.000,0.760,false,false,true
+Nova,Hyper Beast,Classified,The Wildfire Collection,0.000,0.600,false,false,true
+AK-47,Fuel Injector,Covert,The Wildfire Collection,0.000,1.000,false,false,false
+M4A4,The Battlestar,Covert,The Wildfire Collection,0.000,0.640,false,false,false
+Five-SeveN,Kami,Mil-spec,The Winter Offensive Collection,0.000,0.300,false,false,true
+Galil AR,Sandstorm,Mil-spec,The Winter Offensive Collection,0.100,0.600,false,false,true
+M249,Magma,Mil-spec,The Winter Offensive Collection,0.000,0.700,false,false,true
+PP-Bizon,Cobalt Halftone,Mil-spec,The Winter Offensive Collection,0.050,0.450,false,false,true
+Dual Berettas,Marina,Restricted,The Winter Offensive Collection,0.050,0.500,false,false,true
+FAMAS,Pulse,Restricted,The Winter Offensive Collection,0.000,0.400,false,false,true
+MP9,Rose Iron,Restricted,The Winter Offensive Collection,0.000,0.300,false,false,true
+Nova,Rising Skull,Restricted,The Winter Offensive Collection,0.000,0.500,false,false,true
+AWP,Redline,Classified,The Winter Offensive Collection,0.100,0.400,false,false,true
+M4A1-S,Guardian,Classified,The Winter Offensive Collection,0.000,0.500,false,false,true
+P250,Mehndi,Classified,The Winter Offensive Collection,0.000,1.000,false,false,true
+M4A4,Asiimov,Covert,The Winter Offensive Collection,0.180,1.000,false,false,false
+Sawed-Off,The Kraken,Covert,The Winter Offensive Collection,0.000,0.400,false,false,false
+P250,X-Ray,Restricted,The X Ray Collection,0.000,0.300,false,false,false
+FAMAS,Doomkitty,Mil-spec,The eSports 2013 Collection,0.080,0.220,false,false,true
+M4A4,Faded Zebra,Mil-spec,The eSports 2013 Collection,0.060,0.800,false,false,true
+MAG-7,Memento,Mil-spec,The eSports 2013 Collection,0.020,0.180,false,false,true
+Galil AR,Orange DDPAT,Restricted,The eSports 2013 Collection,0.060,0.800,false,false,true
+P250,Splash,Restricted,The eSports 2013 Collection,0.060,0.180,false,false,true
+Sawed-Off,Orange DDPAT,Restricted,The eSports 2013 Collection,0.060,0.800,false,false,true
+AK-47,Red Laminate,Classified,The eSports 2013 Collection,0.060,0.800,false,false,true
+AWP,BOOM,Classified,The eSports 2013 Collection,0.060,0.280,false,false,true
+P90,Death by Kitty,Covert,The eSports 2013 Collection,0.080,0.320,false,false,false
+Five-SeveN,Nightshade,Mil-spec,The eSports 2013 Winter Collection,0.000,0.500,false,false,true
+G3SG1,Azure Zebra,Mil-spec,The eSports 2013 Winter Collection,0.000,0.280,false,false,true
+Galil AR,Blue Titanium,Mil-spec,The eSports 2013 Winter Collection,0.000,0.040,false,false,true
+Nova,Ghost Camo,Mil-spec,The eSports 2013 Winter Collection,0.000,0.400,false,false,true
+P250,Steel Disruption,Mil-spec,The eSports 2013 Winter Collection,0.000,0.200,false,false,true
+PP-Bizon,Water Sigil,Mil-spec,The eSports 2013 Winter Collection,0.000,0.500,false,false,true
+AK-47,Blue Laminate,Restricted,The eSports 2013 Winter Collection,0.020,0.400,false,false,true
+P90,Blind Spot,Restricted,The eSports 2013 Winter Collection,0.000,0.500,false,false,true
+AWP,Electric Hive,Classified,The eSports 2013 Winter Collection,0.000,0.400,false,false,true
+Desert Eagle,Cobalt Disruption,Classified,The eSports 2013 Winter Collection,0.000,0.200,false,false,true
+FAMAS,Afterimage,Classified,The eSports 2013 Winter Collection,0.020,0.400,false,false,true
+M4A4,X-Ray,Covert,The eSports 2013 Winter Collection,0.000,0.300,false,false,false
+CZ75-Auto,Hexane,Mil-spec,The eSports 2014 Summer Collection,0.000,0.400,false,false,true
+MAC-10,Ultraviolet,Mil-spec,The eSports 2014 Summer Collection,0.060,0.800,false,false,true
+Negev,Bratatat,Mil-spec,The eSports 2014 Summer Collection,0.000,1.000,false,false,true
+SSG 08,Dark Water,Mil-spec,The eSports 2014 Summer Collection,0.100,0.260,false,false,true
+USP-S,Blood Tiger,Mil-spec,The eSports 2014 Summer Collection,0.000,0.300,false,false,true
+XM1014,Red Python,Mil-spec,The eSports 2014 Summer Collection,0.080,0.500,false,false,true
+Desert Eagle,Crimson Web,Restricted,The eSports 2014 Summer Collection,0.060,0.800,false,false,true
+Glock-18,Steel Disruption,Restricted,The eSports 2014 Summer Collection,0.000,0.200,false,false,true
+MP7,Ocean Foam,Restricted,The eSports 2014 Summer Collection,0.000,0.080,false,false,true
+P90,Virus,Restricted,The eSports 2014 Summer Collection,0.060,0.800,false,false,true
+PP-Bizon,Blue Streak,Restricted,The eSports 2014 Summer Collection,0.060,0.800,false,false,true
+AUG,Bengal Tiger,Classified,The eSports 2014 Summer Collection,0.060,0.800,false,false,true
+AWP,Corticera,Classified,The eSports 2014 Summer Collection,0.060,0.300,false,false,true
+Nova,Bloomstick,Classified,The eSports 2014 Summer Collection,0.060,0.800,false,false,true
+P2000,Corticera,Classified,The eSports 2014 Summer Collection,0.060,0.300,false,false,true
+AK-47,Jaguar,Covert,The eSports 2014 Summer Collection,0.000,1.000,false,false,false
+M4A4,Bullet Rain,Covert,The eSports 2014 Summer Collection,0.020,0.460,false,false,false

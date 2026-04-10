@@ -1,0 +1,13 @@
+weapon_name,skin_name,rarity,collection,float_min,float_max,stattrak_compatible,souvenir_compatible,tradeup_eligible
+AK-47,Foundation,Mil-Spec,Alpha,0.00,0.70,true,false,true
+M4A4,Mainframe,Mil-Spec,Alpha,0.05,0.80,true,false,true
+Glock-18,Groundwire,Mil-Spec,Bravo,0.00,0.60,true,false,true
+MP9,Slipstream,Mil-Spec,Bravo,0.02,0.65,true,false,true
+AWP,Overcast,Restricted,Alpha,0.00,0.50,true,false,true
+USP-S,Signal,Restricted,Alpha,0.06,0.80,true,false,true
+P250,Undertow,Restricted,Bravo,0.00,0.40,true,false,true
+FAMAS,Voltage,Restricted,Bravo,0.10,0.90,true,false,true
+Desert Eagle,Heat Sink,Classified,Alpha,0.00,0.30,true,false,true
+Galil AR,Shockline,Classified,Bravo,0.00,0.70,true,false,true
+M4A1-S,Red Vector,Covert,Alpha,0.00,0.08,true,false,true
+AK-47,Black Grid,Covert,Bravo,0.06,0.80,true,false,true

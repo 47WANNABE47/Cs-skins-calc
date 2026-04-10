@@ -1,0 +1,7 @@
+brotli<2,>=1
+
+[dev]
+pytest<9,>=8
+
+[ui]
+streamlit<2,>=1.32

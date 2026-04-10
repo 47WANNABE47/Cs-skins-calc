@@ -1,0 +1,15 @@
+market_name,weapon_name,skin_name,wear,price,timestamp,source,quantity,stattrak,souvenir
+AK-47 | Foundation (Field-Tested),AK-47,Foundation,Field-Tested,1.20,2026-03-26T09:00:00,seed,20,false,false
+M4A4 | Mainframe (Field-Tested),M4A4,Mainframe,Field-Tested,1.35,2026-03-26T09:00:00,seed,20,false,false
+Glock-18 | Groundwire (Field-Tested),Glock-18,Groundwire,Field-Tested,0.95,2026-03-26T09:00:00,seed,20,false,false
+MP9 | Slipstream (Field-Tested),MP9,Slipstream,Field-Tested,0.90,2026-03-26T09:00:00,seed,20,false,false
+AWP | Overcast (Field-Tested),AWP,Overcast,Field-Tested,9.80,2026-03-26T09:00:00,seed,5,false,false
+USP-S | Signal (Field-Tested),USP-S,Signal,Field-Tested,7.40,2026-03-26T09:00:00,seed,5,false,false
+P250 | Undertow (Field-Tested),P250,Undertow,Field-Tested,5.60,2026-03-26T09:00:00,seed,5,false,false
+FAMAS | Voltage (Field-Tested),FAMAS,Voltage,Field-Tested,4.90,2026-03-26T09:00:00,seed,5,false,false
+Desert Eagle | Heat Sink (Minimal Wear),Desert Eagle,Heat Sink,Minimal Wear,25.00,2026-03-26T09:00:00,seed,2,false,false
+Galil AR | Shockline (Field-Tested),Galil AR,Shockline,Field-Tested,15.50,2026-03-26T09:00:00,seed,2,false,false
+M4A1-S | Red Vector (Factory New),M4A1-S,Red Vector,Factory New,120.00,2026-03-26T09:00:00,seed,1,false,false
+AK-47 | Black Grid (Field-Tested),AK-47,Black Grid,Field-Tested,42.00,2026-03-26T09:00:00,seed,1,false,false
+AK-47 | Foundation (Field-Tested),AK-47,Foundation,Field-Tested,1.28,2026-03-26T12:00:00,seed2,20,false,false
+AWP | Overcast (Field-Tested),AWP,Overcast,Field-Tested,10.10,2026-03-26T12:00:00,seed2,5,false,false

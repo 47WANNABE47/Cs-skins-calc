@@ -1,0 +1,364 @@
+[
+  {
+    "id": "2026-04-07-deployment-ready-hosted-startup",
+    "title": "The app is ready for hosted deployment now",
+    "date": "2026-04-07",
+    "description": "The server can now start online with one command, use deploy-safe data and cache folders, and start the background refresh scheduler automatically."
+  },
+  {
+    "id": "2026-04-06-refresh-page-no-boxes",
+    "title": "Refresh is flatter and shows the locked full-sweep settings",
+    "date": "2026-04-06",
+    "description": "The extra setup boxes and fields are gone from the Refresh page, and it now clearly shows the fixed mode as Full sweep, Steam plus Skinport, and the 24-hour median price."
+  },
+  {
+    "id": "2026-04-06-refresh-page-fixed-core-settings",
+    "title": "Refresh now always uses the main market settings",
+    "date": "2026-04-06",
+    "description": "The Refresh page now always uses Steam plus Skinport, full sweep, and the median price from the last 24 hours so the setup is simpler."
+  },
+  {
+    "id": "2026-04-06-refresh-starts-auto-too",
+    "title": "Refresh now uses one button and keeps the same settings",
+    "date": "2026-04-06",
+    "description": "The Refresh page now uses one main button that starts the refresh now, keeps auto-refresh going, and reuses the same refresh settings in the background."
+  },
+  {
+    "id": "2026-04-06-auto-refresh-target-coverage",
+    "title": "Auto refresh can keep sweeping until coverage hits your target",
+    "date": "2026-04-06",
+    "description": "The background scheduler can now stay in expansion mode until usable market coverage reaches the target, then switch back to maintenance mode."
+  },
+  {
+    "id": "2026-04-05-refresh-cancel-and-full-scope-progress",
+    "title": "Refresh can be stopped and shows full-sweep scope better now",
+    "date": "2026-04-05",
+    "description": "You can now cancel a running refresh, and full sweep progress now counts against the full market scope instead of the smaller batch size."
+  },
+  {
+    "id": "2026-04-05-refresh-single-progress-bar",
+    "title": "Refresh shows one cleaner progress bar now",
+    "date": "2026-04-05",
+    "description": "The refresh page now shows one overall progress bar with checked and left-to-scan counts, instead of separate bars for each source."
+  },
+  {
+    "id": "2026-04-05-full-sweep-refresh-mode",
+    "title": "Refresh can scan the full market scope now",
+    "date": "2026-04-05",
+    "description": "Refresh now has light, medium, large, and full sweep modes, and full sweep now means all in-scope wear-level market names instead of stopping at 500."
+  },
+  {
+    "id": "2026-04-05-heatmap-simpler-and-cleaner",
+    "title": "The coverage heatmap is easier to read now",
+    "date": "2026-04-05",
+    "description": "The heatmap labels are shorter, the tier badge is smaller, and the collection cards now render cleanly instead of spilling raw markup."
+  },
+  {
+    "id": "2026-04-05-home-heatmap-and-scan-math-check",
+    "title": "Home shows coverage and scans double-check the math now",
+    "date": "2026-04-05",
+    "description": "Home now shows a live collection coverage heatmap, and every scan now re-checks the trade-up math before results are shown."
+  },
+  {
+    "id": "2026-04-05-refresh-labels-clearer",
+    "title": "Refresh labels are easier to read now",
+    "date": "2026-04-05",
+    "description": "The refresh page now separates the current batch from the full market scope so progress is much clearer."
+  },
+  {
+    "id": "2026-04-05-refresh-coverage-visibility",
+    "title": "Refresh shows real market coverage now",
+    "date": "2026-04-05",
+    "description": "The app now shows how much of the wear-level market is in scope, how much is fresh or missing, and where the current sweep is sitting."
+  },
+  {
+    "id": "2026-04-05-refresh-scope-fix",
+    "title": "Refresh now keeps filling the queue",
+    "date": "2026-04-05",
+    "description": "Price refresh now skips recent rows without wasting the whole limit, so it keeps reaching missing skins instead of stopping early."
+  },
+  {
+    "id": "2026-04-04-stale-coverage-repair",
+    "title": "Stale prices are handled more safely now",
+    "date": "2026-04-04",
+    "description": "Steam stays strict, slower fallback sources stay usable longer, and stale scan blockers can now be repaired directly instead of waiting on a blind full refresh."
+  },
+  {
+    "id": "2026-04-04-steam-cache-recovery",
+    "title": "Steam refresh is more resilient now",
+    "date": "2026-04-04",
+    "description": "If the Steam cache file gets corrupted, refresh now falls back safely instead of failing the whole Steam coverage pass."
+  },
+  {
+    "id": "2026-04-04-targeted-coverage-repair",
+    "title": "Price refresh now targets scan blockers first",
+    "date": "2026-04-04",
+    "description": "The app can now show exactly where price coverage is collapsing and target the missing skins, outputs, and wear gaps that are blocking more collections from becoming scan-ready."
+  },
+  {
+    "id": "2026-04-04-broader-scan-candidate-pool",
+    "title": "Trade-up results are less repetitive now",
+    "date": "2026-04-04",
+    "description": "The scanner now explores a wider set of candidate contracts, validates them before display, and hides exact or near-duplicate trade-ups so results feel broader and more realistic."
+  },
+  {
+    "id": "2026-04-03-ambient-visual-polish",
+    "title": "The site feels richer now",
+    "date": "2026-04-03",
+    "description": "The dark theme now has subtle corner figures, soft background glow, and deeper card styling so the app feels more designed without getting noisy."
+  },
+  {
+    "id": "2026-04-03-refresh-page-cleaner-default-rarities",
+    "title": "The refresh page is cleaner now",
+    "date": "2026-04-03",
+    "description": "The extra Scope and Settings labels are gone on the refresh page, and all rarities now start selected by default."
+  },
+  {
+    "id": "2026-04-03-whats-new-home-only",
+    "title": "The updates button only shows on Home now",
+    "date": "2026-04-03",
+    "description": "The What’s New button now stays on the Home page only, so the other pages feel cleaner and less busy."
+  },
+  {
+    "id": "2026-04-03-scan-page-cleanup-low-confidence-default",
+    "title": "The scan page is simpler now",
+    "date": "2026-04-03",
+    "description": "The scan page now always includes low-confidence results, the extra toggle is gone, and the layout is cleaner and easier to scan."
+  },
+  {
+    "id": "2026-04-03-whats-new-badge-visible-no-flash",
+    "title": "The updates button is smoother now",
+    "date": "2026-04-03",
+    "description": "The What’s New button no longer uses the extra browser helper while you click it, and the red ! badge is now drawn directly so it stays visible."
+  },
+  {
+    "id": "2026-04-03-whats-new-button-visible-again",
+    "title": "The updates button is visible again",
+    "date": "2026-04-03",
+    "description": "The What’s New control now uses the real button again so it stays visible, with the red badge layered onto that button instead of replacing it."
+  },
+  {
+    "id": "2026-04-03-whats-new-deploy-header-button",
+    "title": "The updates button now sits by Deploy",
+    "date": "2026-04-03",
+    "description": "The What’s New button now sits up in the top-right header by Deploy, with a red circle badge inside the button when there is something new."
+  },
+  {
+    "id": "2026-04-03-whats-new-header-badge",
+    "title": "The updates button sits higher now",
+    "date": "2026-04-03",
+    "description": "The What’s New button now sits higher by the top-right header actions, and unseen updates show as a red circle badge on the button."
+  },
+  {
+    "id": "2026-04-03-whats-new-button-restyled",
+    "title": "The updates button looks cleaner now",
+    "date": "2026-04-03",
+    "description": "The What’s New button now sits by the top-right header actions, and the alert mark now lives inside the button instead of floating beside it."
+  },
+  {
+    "id": "2026-04-03-whats-new-button-and-ui-cleanup",
+    "title": "The site feels cleaner now",
+    "date": "2026-04-03",
+    "description": "What’s New moved into a small top-right button, normal pages have less extra text, and a new ! badge shows when there is an update you have not opened yet."
+  },
+  {
+    "title": "Refresh starts with both price sources selected now",
+    "date": "2026-04-03",
+    "description": "The Refresh Prices page now preselects both Steam and Skinport so you do not have to keep turning Steam on by hand."
+  },
+  {
+    "title": "Steam refresh can run more lookups in parallel now",
+    "date": "2026-04-03",
+    "description": "The refresh flow now exposes a Steam parallel-request setting so Steam can work through more single-item lookups at once instead of feeling nearly one-by-one."
+  },
+  {
+    "title": "Auto-refresh timestamps are stable now",
+    "date": "2026-04-03",
+    "description": "The scheduler status cards now handle timezone-aware timestamps correctly, so the Home and refresh views no longer crash while showing \"last updated\" labels."
+  },
+  {
+    "title": "Prices refresh automatically now",
+    "date": "2026-04-03",
+    "description": "A background scheduler now keeps Steam-first prices updating on its own with fast incremental cycles and slower full refreshes, while scans keep using the latest saved rows without blocking."
+  },
+  {
+    "title": "Scan payload export no longer crashes",
+    "date": "2026-04-03",
+    "description": "Running a trade-up scan no longer trips a closed CSV buffer error while the UI builds download payloads after results are generated."
+  },
+  {
+    "title": "Steam refresh runs in the background now",
+    "date": "2026-04-03",
+    "description": "Price refresh now launches as a background job with progress, cache-hit, and queue status so scans keep using saved prices instantly instead of waiting on live Steam requests."
+  },
+  {
+    "title": "Steam is the default price source now",
+    "date": "2026-04-03",
+    "description": "The calculator now defaults to Steam-first pricing with Skinport as fallback, and Data Health shows how many scanner-ready rows are true Steam coverage versus fallback."
+  },
+  {
+    "title": "Steam refreshes are quicker to repeat now",
+    "date": "2026-04-03",
+    "description": "Refresh now prioritizes already-known market names first, and the UI suggests a smaller Steam-friendly scope so repeat Steam refreshes do not feel needlessly long."
+  },
+  {
+    "title": "Refresh and scan trust defaults are better now",
+    "date": "2026-04-03",
+    "description": "Steam and Skinport refreshes now use separate throttle defaults, and scans now default to fresh prices and trust-first quality rules instead of quietly leaning on older low-confidence data."
+  },
+  {
+    "title": "App startup is more reliable now",
+    "date": "2026-04-03",
+    "description": "The Windows launcher now starts the site from the project virtual environment instead of depending on a system Python path."
+  },
+  {
+    "title": "Workspace files are leaner now",
+    "date": "2026-04-03",
+    "description": "Internal JSON data and cache files now save in a compact format, and there is a workspace optimization command that removes safe temp artifacts."
+  },
+  {
+    "title": "Steam refresh is more resilient now",
+    "date": "2026-04-03",
+    "description": "Steam refresh now keeps the prices it did fetch even if a few items hit rate limits or fail after retries, instead of aborting the whole refresh."
+  },
+  {
+    "title": "Trade-up prices are clearer now",
+    "date": "2026-04-03",
+    "description": "Output cards now show the market price instead of looking like after-fee values, and the trade-up summaries label after-fee stats more clearly."
+  },
+  {
+    "title": "Price mapping is stricter now",
+    "date": "2026-04-03",
+    "description": "Price parsing now keeps wear and variant flags like StatTrak and Souvenir separate, skips unsafe matches instead of guessing, and adds repair/debug tools for rebuilding stored mappings."
+  },
+  {
+    "title": "Steam prices are supported now",
+    "date": "2026-04-02",
+    "description": "Price refresh can now pull from Steam Community Market as well as Skinport, and the app can compare source coverage more clearly."
+  },
+  {
+    "title": "Scans and results feel faster now",
+    "date": "2026-04-02",
+    "description": "The app now caches more derived trade-up data, reduces repeated price lookups, and paginates result cards so scans and results feel lighter."
+  },
+  {
+    "title": "Price source diagnostics are clearer now",
+    "date": "2026-04-02",
+    "description": "Data Health now shows per-source refresh timing, source-only items, and cross-source price differences to make refresh debugging easier."
+  },
+  {
+    "title": "Detail outputs are cleaner now",
+    "date": "2026-04-02",
+    "description": "The extra output data table was removed from Trade-Up Detail so the outputs tab stays focused on the visual cards."
+  },
+  {
+    "title": "Input and output cards match better now",
+    "date": "2026-04-02",
+    "description": "Input cards now show price too, and output cards use the same cleaner card style instead of a different text-heavy layout."
+  },
+  {
+    "title": "Result and float cards are cleaner now",
+    "date": "2026-04-02",
+    "description": "The detail input cards now use a shorter float label, and the extra top-trade-up button was removed from Results to keep the page cleaner."
+  },
+  {
+    "title": "Detail navigation crash is fixed",
+    "date": "2026-04-02",
+    "description": "Opening a trade-up detail no longer trips a Streamlit session-state error. The page switch now happens safely on rerun."
+  },
+  {
+    "title": "Open detail jumps to detail now",
+    "date": "2026-04-02",
+    "description": "Opening a trade-up from Results now takes you straight to the Detail tab instead of leaving you on the Results page."
+  },
+  {
+    "title": "Input floats are easier to read now",
+    "date": "2026-04-02",
+    "description": "Trade-up detail now focuses on the exact float needed for each input skin. Skin names also use rarity colors for quicker scanning."
+  },
+  {
+    "title": "Trade-up images are live now",
+    "date": "2026-04-02",
+    "description": "Results and detail views now show skin images for inputs and outputs. Missing images fall back cleanly without breaking the layout."
+  },
+  {
+    "title": "Data health and scan blockers read better now",
+    "date": "2026-04-02",
+    "description": "Data Health and zero-result scan sections are less dense now. Blockers, warnings, and next steps are easier to scan."
+  },
+  {
+    "title": "Results and detail feel smoother now",
+    "date": "2026-04-02",
+    "description": "Top picks stand out more now. It is faster to spot a good trade-up and move into the detail view."
+  },
+  {
+    "title": "The app looks cleaner now",
+    "date": "2026-04-02",
+    "description": "The layout is smoother now. Extra text is reduced and the pages feel simpler to use."
+  },
+  {
+    "title": "Refresh handles rate limits better",
+    "date": "2026-04-02",
+    "description": "If the price service says you are going too fast, the app now waits longer and shows a clearer message."
+  },
+  {
+    "title": "Refresh errors are easier to understand",
+    "date": "2026-04-02",
+    "description": "Refresh now keeps more useful price data when a fallback call fails. Error messages are clearer too."
+  },
+  {
+    "title": "Find best trade-ups works better now",
+    "date": "2026-04-02",
+    "description": "The button now moves the best trade-ups to the top without hiding the rest of the list."
+  },
+  {
+    "title": "Collection refresh is much better",
+    "date": "2026-04-02",
+    "description": "If you refresh a collection now, the app pulls the whole collection. This helps keep linked trade-up tiers in sync."
+  },
+  {
+    "title": "Blue tier scans use more collections now",
+    "date": "2026-04-02",
+    "description": "The scanner no longer gets stuck on just a few blue collections. More valid collections are included now."
+  },
+  {
+    "title": "Results are easier to sort",
+    "date": "2026-04-02",
+    "description": "You can now sort trade-ups by best opportunities, ROI, profit chance, or cost. Better trade-ups are easier to spot."
+  },
+  {
+    "title": "Trade-up detail is easier to browse",
+    "date": "2026-04-02",
+    "description": "The detail page now highlights stronger trade-ups first. It is quicker to jump to the ones worth checking."
+  },
+  {
+    "title": "Refresh errors are clearer",
+    "date": "2026-04-02",
+    "description": "Refresh errors now explain the real problem more clearly. The app is less likely to show a vague setup message."
+  },
+  {
+    "title": "Data health shows more detail",
+    "date": "2026-04-01",
+    "description": "You can now see which collections are included, which are blocked, and why they are blocked."
+  },
+  {
+    "title": "Prices can refresh automatically",
+    "date": "2026-03-31",
+    "description": "You can now refresh prices inside the app. You do not need to import everything by hand."
+  },
+  {
+    "title": "The scan page is easier to use",
+    "date": "2026-03-30",
+    "description": "The scan page is simpler now. It shows more trade-ups, even when they are weak."
+  },
+  {
+    "title": "Results are easier to read",
+    "date": "2026-03-30",
+    "description": "Cards, colors, and spacing are cleaner now. Important numbers are easier to spot."
+  },
+  {
+    "title": "Data health is easier to check",
+    "date": "2026-03-29",
+    "description": "You can now see if each trade-up tier has enough prices before you scan."
+  }
+]

@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cs-tradeup-analyzer"
+version = "0.1.0"
+description = "Local desktop-first CS2 trade-up analysis tool"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["brotli>=1,<2"]
+
+[project.optional-dependencies]
+ui = ["streamlit>=1.32,<2"]
+dev = ["pytest>=8,<9"]
+
+[project.scripts]
+cs-tradeup = "cs_tradeup.cli.main:main"
+cs-tradeup-web = "cs_tradeup.deploy:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+cache_dir = ".pytest_cache_dir"

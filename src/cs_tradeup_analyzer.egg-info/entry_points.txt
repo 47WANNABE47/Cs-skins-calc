@@ -1,0 +1,2 @@
+[console_scripts]
+cs-tradeup = cs_tradeup.cli.main:main

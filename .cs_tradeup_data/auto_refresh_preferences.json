@@ -1,0 +1,1 @@
+{"sources":["skinport","steam"],"currency":"EUR","target_usable_coverage_percent":90.0,"full_limit_market_hash_names":null,"skinport_throttle_seconds":40.0,"steam_throttle_seconds":1.5,"steam_max_workers":12,"batch_size":100,"price_metric":"last_24_hours.median","expansion_enabled":true,"maintenance_enabled":true,"require_full_sweep_before_maintenance":false}
