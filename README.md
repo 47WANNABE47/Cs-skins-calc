@@ -25,3 +25,5 @@ Recommended build command:
 ```bash
 pip install -r requirements.txt
 ```
+
+If Railway keeps trying to run `Processing ./.` during build, switch the service to use the included `Dockerfile`. That bypasses Railway's automatic Python package build and uses the exact deployment steps in this repo.

@@ -1,5 +1,11 @@
 [
   {
+    "id": "2026-04-10-railway-docker-build-path",
+    "title": "Railway can use the included Docker build now",
+    "date": "2026-04-10",
+    "description": "The repo now includes a Dockerfile so Railway can skip the failing automatic package-build path and use a fixed hosted setup instead."
+  },
+  {
     "id": "2026-04-10-railway-no-package-build",
     "title": "Railway now starts straight from the repo",
     "date": "2026-04-10",

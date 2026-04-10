@@ -1,0 +1,16 @@
+.git
+.github
+.venv
+__pycache__/
+.pytest_cache
+.pytest_cache_dir
+.pytest_tmp
+.tmp_test_runs
+.codex
+.cs_tradeup_data
+.cs_tradeup_cache
+*.pyc
+*.pyo
+*.pyd
+cs-tradeup-tests-*
+pytest-cache-files-*
